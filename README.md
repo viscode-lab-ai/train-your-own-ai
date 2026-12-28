@@ -11,6 +11,7 @@ Every episode moves the same project forward, and has its own folder.
 |---|---|---|
 | 1 | Example, answer, mistake, small correction, repeat. A tiny program learns the price of potatoes | [episode-01-what-training-means](episode-01-what-training-means) |
 | 2 | Load a small model, choose one answer form, write an exam, and count three scores | [episode-02-first-exam](episode-02-first-exam) |
+| 3 | Good examples matter more than many. Write, make, count, clean, split and read them | [episode-03-prepare-training-data](episode-03-prepare-training-data) |
 
 ## How to use this project
 

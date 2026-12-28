@@ -1,0 +1,6 @@
+{"order": "2 kilo aloo dena", "answer": [{"item": "potato", "quantity": 2, "unit": "kg"}]}
+{"order": "teen packet doodh bhej do", "answer": "3 packet milk"}
+{"order": "1 kilo pyaaz, 1 kilo tamatar, pyaaz rehne do", "answer": [{"item": "onion", "quantity": 1, "unit": "kg"}, {"item": "tomato", "quantity": 1, "unit": "kg"}]}
+{"order": "aadha kilo gajar", "answer": [{"item": "carrot", "quantity": 0.5, "unit": "kg"}]}
+{"order": "ek darjan kele", "answer": [{"item": "banana", "quantity": 1, "unit": "piece"}]}
+{"order": "dukaan khuli hai kya", "answer": []}

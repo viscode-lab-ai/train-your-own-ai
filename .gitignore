@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+runs/
+shop-model/
+llama.cpp/
+*.gguf
+*.safetensors
+*.wav
+*.mp4

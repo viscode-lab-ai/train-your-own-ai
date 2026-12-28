@@ -38,6 +38,9 @@ Only a person can see such a mistake.
 | **Small model, our training** | **34** | 0.2 s | 0.5 GB |
 | Qwen3.5 4B, very good instruction | 23 | 0.73 s | 4.0 GB |
 
+The comparison runs with `uv run final.py NAME` or `uv run final.py NAME good.txt`. In the video, `small-old` is the original small
+model, brought into Ollama in the same way as in Episode 7, but without our notes. `qwen3.5:4b` comes from `ollama pull qwen3.5:4b`.
+
 The bigger model can do many other jobs, and needs no training. Ours can do only this one.
 
 ## Your last task

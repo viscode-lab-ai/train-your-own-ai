@@ -1,0 +1,549 @@
+{"order": "kal subah 1 packet bread bhejna", "answer": [{"item": "bread", "quantity": 1, "unit": "packet"}], "type": "one item"}
+{"order": "5 bunch palak bhej do", "answer": [{"item": "spinach", "quantity": 5, "unit": "bunch"}]}
+{"order": "main bahar hoon, chawal half kg, jeera 250 gram", "answer": [{"item": "rice", "quantity": 0.5, "unit": "kg"}, {"item": "cumin", "quantity": 250, "unit": "g"}]}
+{"order": "please panir 3 pkt, 500 gram adrak, paise kal dunga", "answer": [{"item": "paneer", "quantity": 3, "unit": "packet"}, {"item": "ginger", "quantity": 500, "unit": "g"}]}
+{"order": "good morning bhaiya", "answer": []}
+{"order": "Bhaiya palak 1 bunch", "answer": [{"item": "spinach", "quantity": 1, "unit": "bunch"}]}
+{"order": "half kg saib, achhe wale", "answer": [{"item": "apple", "quantity": 0.5, "unit": "kg"}]}
+{"order": "Bhaiya 10 gobhi aur matar 1 kg dena", "answer": [{"item": "cauliflower", "quantity": 10, "unit": "piece"}, {"item": "peas", "quantity": 1, "unit": "kg"}]}
+{"order": "mujhe char pkt namak aur alu dedh kilo aur 500 gram lehsun chahiye", "answer": [{"item": "salt", "quantity": 4, "unit": "packet"}, {"item": "potato", "quantity": 1.5, "unit": "kg"}, {"item": "garlic", "quantity": 500, "unit": "g"}]}
+{"order": "dhai kilo dahi aur bread 4 packet, bread hata do", "answer": [{"item": "curd", "quantity": 2.5, "unit": "kg"}]}
+{"order": "3 packet dahi, sorry 4 pkt", "answer": [{"item": "curd", "quantity": 4, "unit": "packet"}]}
+{"order": "Bhaiya chai patti 10 packet aur ek pkt namak aur tamatar 4 kg dena", "answer": [{"item": "tea", "quantity": 10, "unit": "packet"}, {"item": "salt", "quantity": 1, "unit": "packet"}, {"item": "tomato", "quantity": 4, "unit": "kg"}]}
+{"order": "Bhaiya paanch nimboo dena", "answer": [{"item": "lemon", "quantity": 5, "unit": "piece"}]}
+{"order": "ghee 2 litre aur 5 packet makkhan aur tel 10 litre", "answer": [{"item": "ghee", "quantity": 2, "unit": "litre"}, {"item": "butter", "quantity": 5, "unit": "packet"}, {"item": "oil", "quantity": 10, "unit": "litre"}]}
+{"order": "mujhe toothpaste teen, sorry paanch", "answer": [{"item": "toothpaste", "quantity": 5, "unit": "piece"}]}
+{"order": "mujhe 1 pkt jeera bhej do", "answer": [{"item": "cumin", "quantity": 1, "unit": "packet"}]}
+{"order": "please pav das packet aur 2 kg aaloo, pav nahi chahiye", "answer": [{"item": "potato", "quantity": 2, "unit": "kg"}]}
+{"order": "3 kg alu", "answer": [{"item": "potato", "quantity": 3, "unit": "kg"}]}
+{"order": "das pkt biskut", "answer": [{"item": "biscuit", "quantity": 10, "unit": "packet"}]}
+{"order": "Bhaiya toothpaste 1 chahiye", "answer": [{"item": "toothpaste", "quantity": 1, "unit": "piece"}]}
+{"order": "please 1 pkt coffee aur ek packet poha", "answer": [{"item": "coffee", "quantity": 1, "unit": "packet"}, {"item": "poha", "quantity": 1, "unit": "packet"}]}
+{"order": "suno bhaiya, Bhaiya atta aadha kilo aur das kg chini chahiye", "answer": [{"item": "flour", "quantity": 0.5, "unit": "kg"}, {"item": "sugar", "quantity": 10, "unit": "kg"}]}
+{"order": "please daal aadha kg, paav kg lahsun, 10 bunch dhania dena", "answer": [{"item": "lentils", "quantity": 0.5, "unit": "kg"}, {"item": "garlic", "quantity": 0.25, "unit": "kg"}, {"item": "coriander", "quantity": 10, "unit": "bunch"}]}
+{"order": "please dahi char kg dena", "answer": [{"item": "curd", "quantity": 4, "unit": "kg"}]}
+{"order": "Bhaiya chaval dedh kg aur 2 kilo panir chahiye, achhe wale", "answer": [{"item": "rice", "quantity": 1.5, "unit": "kg"}, {"item": "paneer", "quantity": 2, "unit": "kg"}]}
+{"order": "biscuit 5 packet chahiye", "answer": [{"item": "biscuit", "quantity": 5, "unit": "packet"}]}
+{"order": "kele 10 darjan chahiye", "answer": [{"item": "banana", "quantity": 10, "unit": "dozen"}]}
+{"order": "anda 10 dozen aur pyaj do kg aur paneer das pkt dena", "answer": [{"item": "egg", "quantity": 10, "unit": "dozen"}, {"item": "onion", "quantity": 2, "unit": "kg"}, {"item": "paneer", "quantity": 10, "unit": "packet"}]}
+{"order": "mujhe aata 5 kg bhej do", "answer": [{"item": "flour", "quantity": 5, "unit": "kg"}]}
+{"order": "mujhe shampoo do chahiye", "answer": [{"item": "shampoo", "quantity": 2, "unit": "piece"}]}
+{"order": "Bhaiya nimbu das dena", "answer": [{"item": "lemon", "quantity": 10, "unit": "piece"}]}
+{"order": "mujhe tel aadha litre, sorry teen litre", "answer": [{"item": "oil", "quantity": 3, "unit": "litre"}]}
+{"order": "mujhe char litre doodh aur das patta gobhi aur do dozen ande", "answer": [{"item": "milk", "quantity": 4, "unit": "litre"}, {"item": "cabbage", "quantity": 10, "unit": "piece"}, {"item": "egg", "quantity": 2, "unit": "dozen"}]}
+{"order": "discount milega kya", "answer": []}
+{"order": "Bhaiya half kg tamater chahiye", "answer": [{"item": "tomato", "quantity": 0.5, "unit": "kg"}]}
+{"order": "kele 1 darjan aur ande ek dozen, kele hata do", "answer": [{"item": "egg", "quantity": 1, "unit": "dozen"}]}
+{"order": "Bhaiya adrak 500 gram, paanch kilo dal, chole 1 kg", "answer": [{"item": "ginger", "quantity": 500, "unit": "g"}, {"item": "lentils", "quantity": 5, "unit": "kg"}, {"item": "chickpeas", "quantity": 1, "unit": "kg"}]}
+{"order": "mujhe seb teen kg, sorry half kg", "answer": [{"item": "apple", "quantity": 0.5, "unit": "kg"}]}
+{"order": "mujhe seb aadha kg chahiye", "answer": [{"item": "apple", "quantity": 0.5, "unit": "kg"}]}
+{"order": "kya online order le sakte ho", "answer": []}
+{"order": "mujhe 4 darjan ande dena", "answer": [{"item": "egg", "quantity": 4, "unit": "dozen"}]}
+{"order": "ghee 3 kilo aur dal 5 kg aur ek litre doodh bhej do", "answer": [{"item": "ghee", "quantity": 3, "unit": "kg"}, {"item": "lentils", "quantity": 5, "unit": "kg"}, {"item": "milk", "quantity": 1, "unit": "litre"}]}
+{"order": "3 kg patta gobhi, aata dedh kg, aata nahi chahiye", "answer": [{"item": "cabbage", "quantity": 3, "unit": "kg"}]}
+{"order": "please sabun 1 chahiye", "answer": [{"item": "soap", "quantity": 1, "unit": "piece"}]}
+{"order": "mujhe nimbu do dena", "answer": [{"item": "lemon", "quantity": 2, "unit": "piece"}]}
+{"order": "mujhe lahsun 3 kilo, arre nahi ek kg", "answer": [{"item": "garlic", "quantity": 1, "unit": "kg"}]}
+{"order": "chini dhai kg aur char kilo kanda chahiye, shaam tak", "answer": [{"item": "sugar", "quantity": 2.5, "unit": "kg"}, {"item": "onion", "quantity": 4, "unit": "kg"}]}
+{"order": "Bhaiya aata 4 kilo aur dedh kg alu bhej do, taaza dena", "answer": [{"item": "flour", "quantity": 4, "unit": "kg"}, {"item": "potato", "quantity": 1.5, "unit": "kg"}]}
+{"order": "ghee 3 litre, half kg mutter, mutter hata do", "answer": [{"item": "ghee", "quantity": 3, "unit": "litre"}]}
+{"order": "please lehsun 200 gram aur 3 kg palak, palak mat bhejna", "answer": [{"item": "garlic", "quantity": 200, "unit": "g"}]}
+{"order": "seb 10 kilo", "answer": [{"item": "apple", "quantity": 10, "unit": "kg"}]}
+{"order": "baingan ek kilo aur 5 packet poha chahiye", "answer": [{"item": "brinjal", "quantity": 1, "unit": "kg"}, {"item": "poha", "quantity": 5, "unit": "packet"}]}
+{"order": "half kilo chaval aur haldi char packet chahiye", "answer": [{"item": "rice", "quantity": 0.5, "unit": "kg"}, {"item": "turmeric", "quantity": 4, "unit": "packet"}]}
+{"order": "seb half kilo aur kanda 3 kg aur do darjan santre, santre cancel", "answer": [{"item": "apple", "quantity": 0.5, "unit": "kg"}, {"item": "onion", "quantity": 3, "unit": "kg"}]}
+{"order": "Bhaiya makkhan 5 packet bhej do, achhe wale", "answer": [{"item": "butter", "quantity": 5, "unit": "packet"}]}
+{"order": "Bhaiya toothpaste 1 chahiye, achhe wale", "answer": [{"item": "toothpaste", "quantity": 1, "unit": "piece"}]}
+{"order": "cheeni 1 kilo, chai patti 1 packet, doodh 1 packet", "answer": [{"item": "sugar", "quantity": 1, "unit": "kg"}, {"item": "tea", "quantity": 1, "unit": "packet"}, {"item": "milk", "quantity": 1, "unit": "packet"}], "type": "many items"}
+{"order": "Bhaiya 3 gobhi bhej do", "answer": [{"item": "cauliflower", "quantity": 3, "unit": "piece"}]}
+{"order": "teen kilo gobhi, das pkt biskut, palak 1 bunch, biskut nahi chahiye", "answer": [{"item": "cauliflower", "quantity": 3, "unit": "kg"}, {"item": "spinach", "quantity": 1, "unit": "bunch"}]}
+{"order": "mujhe 5 patta gobhi, arre nahi 2", "answer": [{"item": "cabbage", "quantity": 2, "unit": "piece"}]}
+{"order": "chini paav kilo bhej do", "answer": [{"item": "sugar", "quantity": 0.25, "unit": "kg"}]}
+{"order": "please paanch kg patta gobhi, 5 toothpaste, paanch shampoo, patta gobhi hata do", "answer": [{"item": "toothpaste", "quantity": 5, "unit": "piece"}, {"item": "shampoo", "quantity": 5, "unit": "piece"}]}
+{"order": "dhania do bunch, sorry do bunch", "answer": [{"item": "coriander", "quantity": 2, "unit": "bunch"}]}
+{"order": "lehsun half kilo aur 250 gram makkhan bhej do", "answer": [{"item": "garlic", "quantity": 0.5, "unit": "kg"}, {"item": "butter", "quantity": 250, "unit": "g"}]}
+{"order": "mujhe das kg pyaaz, nahi 2 kg", "answer": [{"item": "onion", "quantity": 2, "unit": "kg"}]}
+{"order": "3 packet doodh rakh dena", "answer": [{"item": "milk", "quantity": 3, "unit": "packet"}], "type": "one item"}
+{"order": "500 gram hari mirch aur 3 patta gobhi dena", "answer": [{"item": "green chilli", "quantity": 500, "unit": "g"}, {"item": "cabbage", "quantity": 3, "unit": "piece"}]}
+{"order": "toothpaste 4 aur chaipatti 5 packet, achhe wale", "answer": [{"item": "toothpaste", "quantity": 4, "unit": "piece"}, {"item": "tea", "quantity": 5, "unit": "packet"}]}
+{"order": "please ek toothpaste chahiye", "answer": [{"item": "toothpaste", "quantity": 1, "unit": "piece"}]}
+{"order": "2 packet biscuit, sorry 3 packet kar do", "answer": [{"item": "biscuit", "quantity": 3, "unit": "packet"}], "type": "cancelled"}
+{"order": "please teen kg phool gobhi bhej do", "answer": [{"item": "cauliflower", "quantity": 3, "unit": "kg"}]}
+{"order": "mujhe 3 packet chaipatti aur 5 dozen kela, chaipatti hata do", "answer": [{"item": "banana", "quantity": 5, "unit": "dozen"}]}
+{"order": "phool gobhi paanch kg dena", "answer": [{"item": "cauliflower", "quantity": 5, "unit": "kg"}]}
+{"order": "mujhe dal dedh kg, half kg gobhi, aadha kg chini dena", "answer": [{"item": "lentils", "quantity": 1.5, "unit": "kg"}, {"item": "cauliflower", "quantity": 0.5, "unit": "kg"}, {"item": "sugar", "quantity": 0.5, "unit": "kg"}]}
+{"order": "please pav do packet", "answer": [{"item": "bread", "quantity": 2, "unit": "packet"}]}
+{"order": "please aaloo char kilo bhej do", "answer": [{"item": "potato", "quantity": 4, "unit": "kg"}]}
+{"order": "3 litre doodh, aaloo dhai kilo, noodles ek pkt bhej do", "answer": [{"item": "milk", "quantity": 3, "unit": "litre"}, {"item": "potato", "quantity": 2.5, "unit": "kg"}, {"item": "noodles", "quantity": 1, "unit": "packet"}]}
+{"order": "mujhe 10 kilo chini aur 2 packet bread aur chaval paanch kilo dena", "answer": [{"item": "sugar", "quantity": 10, "unit": "kg"}, {"item": "bread", "quantity": 2, "unit": "packet"}, {"item": "rice", "quantity": 5, "unit": "kg"}]}
+{"order": "thank you, saman mil gaya", "answer": []}
+{"order": "10 litre doodh, sorry do litre", "answer": [{"item": "milk", "quantity": 2, "unit": "litre"}]}
+{"order": "mujhe 200 gram adrak, arre nahi 200 gram", "answer": [{"item": "ginger", "quantity": 200, "unit": "g"}]}
+{"order": "3 pkt biscuit dena", "answer": [{"item": "biscuit", "quantity": 3, "unit": "packet"}]}
+{"order": "mujhe 3 packet haldi dena", "answer": [{"item": "turmeric", "quantity": 3, "unit": "packet"}]}
+{"order": "mujhe lehsun 2 kilo aur paav kg gajar, gajar nahi chahiye", "answer": [{"item": "garlic", "quantity": 2, "unit": "kg"}]}
+{"order": "bhindi ek kg", "answer": [{"item": "okra", "quantity": 1, "unit": "kg"}]}
+{"order": "please 5 pkt dahi", "answer": [{"item": "curd", "quantity": 5, "unit": "packet"}]}
+{"order": "Bhaiya pav 3 packet, tel 10 litre, anda teen dozen, tel hata do", "answer": [{"item": "bread", "quantity": 3, "unit": "packet"}, {"item": "egg", "quantity": 3, "unit": "dozen"}]}
+{"order": "Bhaiya sabun 3, 4 toothpaste, tel 10 litre bhej do", "answer": [{"item": "soap", "quantity": 3, "unit": "piece"}, {"item": "toothpaste", "quantity": 4, "unit": "piece"}, {"item": "oil", "quantity": 10, "unit": "litre"}]}
+{"order": "Bhaiya 10 bunch dhaniya, 5 toothpaste, shampoo 3 bhej do", "answer": [{"item": "coriander", "quantity": 10, "unit": "bunch"}, {"item": "toothpaste", "quantity": 5, "unit": "piece"}, {"item": "shampoo", "quantity": 3, "unit": "piece"}]}
+{"order": "dahi paanch pkt aur patta gobhi teen bhej do", "answer": [{"item": "curd", "quantity": 5, "unit": "packet"}, {"item": "cabbage", "quantity": 3, "unit": "piece"}]}
+{"order": "200 gram adrak aur kela das darjan", "answer": [{"item": "ginger", "quantity": 200, "unit": "g"}, {"item": "banana", "quantity": 10, "unit": "dozen"}]}
+{"order": "mujhe bhindi teen kilo, arre nahi do kg", "answer": [{"item": "okra", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe poha ek packet, arre nahi 5 pkt", "answer": [{"item": "poha", "quantity": 5, "unit": "packet"}]}
+{"order": "Bhaiya alu ek kilo bhej do", "answer": [{"item": "potato", "quantity": 1, "unit": "kg"}]}
+{"order": "patta gobhi paanch kilo", "answer": [{"item": "cabbage", "quantity": 5, "unit": "kg"}]}
+{"order": "please paanch kilo seb dena", "answer": [{"item": "apple", "quantity": 5, "unit": "kg"}]}
+{"order": "Bhaiya 1 gobhi", "answer": [{"item": "cauliflower", "quantity": 1, "unit": "piece"}]}
+{"order": "chawal 4 kg, sorry dhai kilo", "answer": [{"item": "rice", "quantity": 2.5, "unit": "kg"}]}
+{"order": "please doodh char litre aur 1 phool gobhi bhej do", "answer": [{"item": "milk", "quantity": 4, "unit": "litre"}, {"item": "cauliflower", "quantity": 1, "unit": "piece"}]}
+{"order": "mujhe adrak 500 gram chahiye", "answer": [{"item": "ginger", "quantity": 500, "unit": "g"}]}
+{"order": "mujhe do packet chaipatti, char shampoo, shampoo cancel", "answer": [{"item": "tea", "quantity": 2, "unit": "packet"}]}
+{"order": "please teen packet namak bhej do", "answer": [{"item": "salt", "quantity": 3, "unit": "packet"}]}
+{"order": "do kg chole, 3 pkt poha, chole nahi chahiye", "answer": [{"item": "poha", "quantity": 3, "unit": "packet"}]}
+{"order": "theek hai bhaiya", "answer": []}
+{"order": "please 200 gram butter aur alu do kilo", "answer": [{"item": "butter", "quantity": 200, "unit": "g"}, {"item": "potato", "quantity": 2, "unit": "kg"}]}
+{"order": "Bhaiya 100 gram jeera dena", "answer": [{"item": "cumin", "quantity": 100, "unit": "g"}]}
+{"order": "Bhaiya poha paav kilo dena", "answer": [{"item": "poha", "quantity": 0.25, "unit": "kg"}]}
+{"order": "bhindi 1 kilo dena", "answer": [{"item": "okra", "quantity": 1, "unit": "kg"}]}
+{"order": "lahsun half kilo, toothpaste char chahiye", "answer": [{"item": "garlic", "quantity": 0.5, "unit": "kg"}, {"item": "toothpaste", "quantity": 4, "unit": "piece"}]}
+{"order": "mujhe 3 kg saib aur 3 pkt paneer aur paanch dozen kela dena", "answer": [{"item": "apple", "quantity": 3, "unit": "kg"}, {"item": "paneer", "quantity": 3, "unit": "packet"}, {"item": "banana", "quantity": 5, "unit": "dozen"}]}
+{"order": "please 1 packet haldi dena", "answer": [{"item": "turmeric", "quantity": 1, "unit": "packet"}]}
+{"order": "dahi 2 kg aur paav kg mutter bhej do", "answer": [{"item": "curd", "quantity": 2, "unit": "kg"}, {"item": "peas", "quantity": 0.25, "unit": "kg"}]}
+{"order": "aloo 3 kilo aur pyaaz 2 kilo de do", "answer": [{"item": "potato", "quantity": 3, "unit": "kg"}, {"item": "onion", "quantity": 2, "unit": "kg"}], "type": "many items"}
+{"order": "please 5 kg gajar", "answer": [{"item": "carrot", "quantity": 5, "unit": "kg"}]}
+{"order": "Bhaiya panir 250 gram aur chawal 2 kg, panir mat dena", "answer": [{"item": "rice", "quantity": 2, "unit": "kg"}]}
+{"order": "dukaan khuli hai kya", "answer": []}
+{"order": "mujhe 1 kilo poha, sorry das kilo", "answer": [{"item": "poha", "quantity": 10, "unit": "kg"}]}
+{"order": "mujhe palak 3 bunch aur kele ek darjan chahiye, taaza dena", "answer": [{"item": "spinach", "quantity": 3, "unit": "bunch"}, {"item": "banana", "quantity": 1, "unit": "dozen"}]}
+{"order": "please shampoo ek aur kela 2 dozen dena", "answer": [{"item": "shampoo", "quantity": 1, "unit": "piece"}, {"item": "banana", "quantity": 2, "unit": "dozen"}]}
+{"order": "ek kilo daal, chaipatti 1 pkt bhej do", "answer": [{"item": "lentils", "quantity": 1, "unit": "kg"}, {"item": "tea", "quantity": 1, "unit": "packet"}]}
+{"order": "paanch shampoo", "answer": [{"item": "shampoo", "quantity": 5, "unit": "piece"}]}
+{"order": "teen kilo baigan, jeera 200 gram bhej do", "answer": [{"item": "brinjal", "quantity": 3, "unit": "kg"}, {"item": "cumin", "quantity": 200, "unit": "g"}]}
+{"order": "please do darjan kela bhej do", "answer": [{"item": "banana", "quantity": 2, "unit": "dozen"}]}
+{"order": "mujhe chaval paanch kilo aur ek pkt poha aur half kilo atta chahiye", "answer": [{"item": "rice", "quantity": 5, "unit": "kg"}, {"item": "poha", "quantity": 1, "unit": "packet"}, {"item": "flour", "quantity": 0.5, "unit": "kg"}]}
+{"order": "Bhaiya patta gobhi 4 kg, baingan 2 kilo, patta gobhi mat bhejna", "answer": [{"item": "brinjal", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe paanch kilo bhindi, teen pkt chaipatti, ek kg alu chahiye", "answer": [{"item": "okra", "quantity": 5, "unit": "kg"}, {"item": "tea", "quantity": 3, "unit": "packet"}, {"item": "potato", "quantity": 1, "unit": "kg"}]}
+{"order": "mummy ne bola, please aaloo half kg aur gajar ek kilo bhej do", "answer": [{"item": "potato", "quantity": 0.5, "unit": "kg"}, {"item": "carrot", "quantity": 1, "unit": "kg"}]}
+{"order": "please noodles 2 pkt aur 2 kilo chini", "answer": [{"item": "noodles", "quantity": 2, "unit": "packet"}, {"item": "sugar", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe 10 packet dudh aur coffee 10 packet aur namak 1 packet bhej do", "answer": [{"item": "milk", "quantity": 10, "unit": "packet"}, {"item": "coffee", "quantity": 10, "unit": "packet"}, {"item": "salt", "quantity": 1, "unit": "packet"}]}
+{"order": "Bhaiya 1 litre ghee aur coffee 1 packet aur chawal paav kg dena", "answer": [{"item": "ghee", "quantity": 1, "unit": "litre"}, {"item": "coffee", "quantity": 1, "unit": "packet"}, {"item": "rice", "quantity": 0.25, "unit": "kg"}]}
+{"order": "please char kilo cheeni, noodles 5 pkt, aam do kg chahiye", "answer": [{"item": "sugar", "quantity": 4, "unit": "kg"}, {"item": "noodles", "quantity": 5, "unit": "packet"}, {"item": "mango", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe 1 kilo seb, arre nahi char kilo", "answer": [{"item": "apple", "quantity": 4, "unit": "kg"}]}
+{"order": "mujhe half kg dahi dena, shaam tak", "answer": [{"item": "curd", "quantity": 0.5, "unit": "kg"}]}
+{"order": "please nimbu do aur bhindi 3 kilo aur do litre tel", "answer": [{"item": "lemon", "quantity": 2, "unit": "piece"}, {"item": "okra", "quantity": 3, "unit": "kg"}, {"item": "oil", "quantity": 2, "unit": "litre"}]}
+{"order": "please baigan ek kilo, nahi half kilo", "answer": [{"item": "brinjal", "quantity": 0.5, "unit": "kg"}]}
+{"order": "saib 10 kg aur 5 packet dudh, saib rehne do", "answer": [{"item": "milk", "quantity": 5, "unit": "packet"}]}
+{"order": "Bhaiya 250 gram makkhan, char kg dahi bhej do", "answer": [{"item": "butter", "quantity": 250, "unit": "g"}, {"item": "curd", "quantity": 4, "unit": "kg"}]}
+{"order": "mujhe 4 nimboo", "answer": [{"item": "lemon", "quantity": 4, "unit": "piece"}]}
+{"order": "coffee 2 packet", "answer": [{"item": "coffee", "quantity": 2, "unit": "packet"}]}
+{"order": "dedh kilo mirchi aur chaipatti paanch pkt, mirchi nahi chahiye", "answer": [{"item": "tea", "quantity": 5, "unit": "packet"}]}
+{"order": "Bhaiya 5 packet pav dena", "answer": [{"item": "bread", "quantity": 5, "unit": "packet"}]}
+{"order": "Bhaiya panir char kg, arre nahi dhai kg", "answer": [{"item": "paneer", "quantity": 2.5, "unit": "kg"}]}
+{"order": "5 pkt coffee aur dedh kg atta, coffee cancel", "answer": [{"item": "flour", "quantity": 1.5, "unit": "kg"}]}
+{"order": "please palak ek bunch, ek kilo saib, palak nahi chahiye", "answer": [{"item": "apple", "quantity": 1, "unit": "kg"}]}
+{"order": "Bhaiya 500 gram hari mirch aur ek packet bread dena", "answer": [{"item": "green chilli", "quantity": 500, "unit": "g"}, {"item": "bread", "quantity": 1, "unit": "packet"}]}
+{"order": "Bhaiya 4 kilo paneer, sorry 2 kilo", "answer": [{"item": "paneer", "quantity": 2, "unit": "kg"}]}
+{"order": "das dozen anda, sorry 3 darjan", "answer": [{"item": "egg", "quantity": 3, "unit": "dozen"}]}
+{"order": "Bhaiya dedh kg adrak chahiye", "answer": [{"item": "ginger", "quantity": 1.5, "unit": "kg"}]}
+{"order": "please matar 2 kilo", "answer": [{"item": "peas", "quantity": 2, "unit": "kg"}]}
+{"order": "dudh das litre aur 100 gram hari mirch bhej do", "answer": [{"item": "milk", "quantity": 10, "unit": "litre"}, {"item": "green chilli", "quantity": 100, "unit": "g"}]}
+{"order": "gajar paav kg chahiye", "answer": [{"item": "carrot", "quantity": 0.25, "unit": "kg"}]}
+{"order": "aaj ka rate list bhejo", "answer": [], "type": "not an order"}
+{"order": "Bhaiya bhindi 2 kilo chahiye", "answer": [{"item": "okra", "quantity": 2, "unit": "kg"}]}
+{"order": "dedh kg baigan dena", "answer": [{"item": "brinjal", "quantity": 1.5, "unit": "kg"}]}
+{"order": "please 5 kilo daal, nahi 1 kilo", "answer": [{"item": "lentils", "quantity": 1, "unit": "kg"}]}
+{"order": "Bhaiya 5 pkt namak", "answer": [{"item": "salt", "quantity": 5, "unit": "packet"}]}
+{"order": "kal chhutti, das kilo mutter, ghee dhai kilo", "answer": [{"item": "peas", "quantity": 10, "unit": "kg"}, {"item": "ghee", "quantity": 2.5, "unit": "kg"}]}
+{"order": "char pkt coffee, namak char packet, char gobhi dena", "answer": [{"item": "coffee", "quantity": 4, "unit": "packet"}, {"item": "salt", "quantity": 4, "unit": "packet"}, {"item": "cauliflower", "quantity": 4, "unit": "piece"}]}
+{"order": "chawal ek kg, nahi do kg", "answer": [{"item": "rice", "quantity": 2, "unit": "kg"}]}
+{"order": "2 kilo ghee aur 3 kilo baingan aur dal 1 kg", "answer": [{"item": "ghee", "quantity": 2, "unit": "kg"}, {"item": "brinjal", "quantity": 3, "unit": "kg"}, {"item": "lentils", "quantity": 1, "unit": "kg"}]}
+{"order": "cheeni mehngi ho gayi kya", "answer": []}
+{"order": "Bhaiya dal aadha kilo, arre nahi paav kg", "answer": [{"item": "lentils", "quantity": 0.25, "unit": "kg"}]}
+{"order": "2 kg chaval, chini 3 kilo chahiye, shaam tak", "answer": [{"item": "rice", "quantity": 2, "unit": "kg"}, {"item": "sugar", "quantity": 3, "unit": "kg"}]}
+{"order": "UPI se payment kar du", "answer": []}
+{"order": "mujhe tamatar aadha kg bhej do", "answer": [{"item": "tomato", "quantity": 0.5, "unit": "kg"}]}
+{"order": "4 shampoo, nahi paanch", "answer": [{"item": "shampoo", "quantity": 5, "unit": "piece"}]}
+{"order": "mujhe coffee paanch pkt, nahi 1 packet", "answer": [{"item": "coffee", "quantity": 1, "unit": "packet"}]}
+{"order": "please do phool gobhi aur ghee dedh kilo bhej do bachhon ke liye", "answer": [{"item": "cauliflower", "quantity": 2, "unit": "piece"}, {"item": "ghee", "quantity": 1.5, "unit": "kg"}]}
+{"order": "mujhe dhai kilo aloo, santre do darjan dena", "answer": [{"item": "potato", "quantity": 2.5, "unit": "kg"}, {"item": "orange", "quantity": 2, "unit": "dozen"}]}
+{"order": "mujhe seb 5 kilo, nahi half kg", "answer": [{"item": "apple", "quantity": 0.5, "unit": "kg"}]}
+{"order": "char nimbu dena", "answer": [{"item": "lemon", "quantity": 4, "unit": "piece"}]}
+{"order": "doodh kitne ka hai", "answer": []}
+{"order": "abhi order nahi karna hai", "answer": []}
+{"order": "jaldi hai, please phool gobhi char kilo dena", "answer": [{"item": "cauliflower", "quantity": 4, "unit": "kg"}]}
+{"order": "Bhaiya chaipatti 10 pkt, arre nahi 10 packet", "answer": [{"item": "tea", "quantity": 10, "unit": "packet"}]}
+{"order": "200 gram mirchi aur 3 pkt biscuit chahiye", "answer": [{"item": "green chilli", "quantity": 200, "unit": "g"}, {"item": "biscuit", "quantity": 3, "unit": "packet"}]}
+{"order": "poha paanch packet aur do dozen kele aur aloo 4 kilo, poha hata do", "answer": [{"item": "banana", "quantity": 2, "unit": "dozen"}, {"item": "potato", "quantity": 4, "unit": "kg"}]}
+{"order": "mummy ne bola, please tamater teen kilo, coffee 2 packet dena", "answer": [{"item": "tomato", "quantity": 3, "unit": "kg"}, {"item": "coffee", "quantity": 2, "unit": "packet"}]}
+{"order": "mujhe patta gobhi 1 aur dhai kilo aata aur ek kilo daal dena", "answer": [{"item": "cabbage", "quantity": 1, "unit": "piece"}, {"item": "flour", "quantity": 2.5, "unit": "kg"}, {"item": "lentils", "quantity": 1, "unit": "kg"}]}
+{"order": "mujhe tamatar das kg, aloo half kilo, aloo hata do", "answer": [{"item": "tomato", "quantity": 10, "unit": "kg"}]}
+{"order": "2 gobhi", "answer": [{"item": "cauliflower", "quantity": 2, "unit": "piece"}]}
+{"order": "gajar 1 kilo, matar 1 kilo, matar nahi chahiye", "answer": [{"item": "carrot", "quantity": 1, "unit": "kg"}], "type": "cancelled"}
+{"order": "mujhe dedh kg cheeni aur 500 gram haldi aur chaval 2 kg, cheeni rehne do", "answer": [{"item": "turmeric", "quantity": 500, "unit": "g"}, {"item": "rice", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe 200 gram haldi, ek litre tel bhej do", "answer": [{"item": "turmeric", "quantity": 200, "unit": "g"}, {"item": "oil", "quantity": 1, "unit": "litre"}]}
+{"order": "ek gobhi, 5 kg aaloo, adrak 200 gram, gobhi rehne do", "answer": [{"item": "potato", "quantity": 5, "unit": "kg"}, {"item": "ginger", "quantity": 200, "unit": "g"}]}
+{"order": "mujhe 5 litre tel bhej do", "answer": [{"item": "oil", "quantity": 5, "unit": "litre"}]}
+{"order": "Bhaiya 1 toothpaste aur char kg gajar chahiye bachhon ke liye", "answer": [{"item": "toothpaste", "quantity": 1, "unit": "piece"}, {"item": "carrot", "quantity": 4, "unit": "kg"}]}
+{"order": "10 pkt butter chahiye", "answer": [{"item": "butter", "quantity": 10, "unit": "packet"}]}
+{"order": "kal chhutti, mujhe 10 litre dudh aur aam char kg bhej do", "answer": [{"item": "milk", "quantity": 10, "unit": "litre"}, {"item": "mango", "quantity": 4, "unit": "kg"}]}
+{"order": "toothpaste 5 chahiye", "answer": [{"item": "toothpaste", "quantity": 5, "unit": "piece"}]}
+{"order": "Bhaiya 10 kilo lehsun bhej do", "answer": [{"item": "garlic", "quantity": 10, "unit": "kg"}]}
+{"order": "mujhe shampoo paanch dena", "answer": [{"item": "shampoo", "quantity": 5, "unit": "piece"}]}
+{"order": "cheeni char kilo chahiye bachhon ke liye", "answer": [{"item": "sugar", "quantity": 4, "unit": "kg"}]}
+{"order": "please saib teen kilo bhej do", "answer": [{"item": "apple", "quantity": 3, "unit": "kg"}]}
+{"order": "Bhaiya aloo dedh kg, sorry dhai kilo", "answer": [{"item": "potato", "quantity": 2.5, "unit": "kg"}]}
+{"order": "please ek nimbu, toothpaste 1, aam 3 kg", "answer": [{"item": "lemon", "quantity": 1, "unit": "piece"}, {"item": "toothpaste", "quantity": 1, "unit": "piece"}, {"item": "mango", "quantity": 3, "unit": "kg"}]}
+{"order": "Bhaiya chawal char kilo chahiye", "answer": [{"item": "rice", "quantity": 4, "unit": "kg"}]}
+{"order": "please seb paav kilo, dhai kilo tamater, das packet namak", "answer": [{"item": "apple", "quantity": 0.25, "unit": "kg"}, {"item": "tomato", "quantity": 2.5, "unit": "kg"}, {"item": "salt", "quantity": 10, "unit": "packet"}]}
+{"order": "mujhe saib 2 kg bhej do", "answer": [{"item": "apple", "quantity": 2, "unit": "kg"}]}
+{"order": "please 4 sabun aur 10 shampoo aur chaval 1 kilo bhej do", "answer": [{"item": "soap", "quantity": 4, "unit": "piece"}, {"item": "shampoo", "quantity": 10, "unit": "piece"}, {"item": "rice", "quantity": 1, "unit": "kg"}]}
+{"order": "kitne baje tak khule ho", "answer": []}
+{"order": "santra aadha dozen dena", "answer": [{"item": "orange", "quantity": 0.5, "unit": "dozen"}]}
+{"order": "Bhaiya do nimboo dena", "answer": [{"item": "lemon", "quantity": 2, "unit": "piece"}]}
+{"order": "do bunch dhania, arre nahi do bunch", "answer": [{"item": "coriander", "quantity": 2, "unit": "bunch"}]}
+{"order": "dhai kilo mutter ghar pe", "answer": [{"item": "peas", "quantity": 2.5, "unit": "kg"}]}
+{"order": "Bhaiya paanch gobhi, sorry 4", "answer": [{"item": "cauliflower", "quantity": 4, "unit": "piece"}]}
+{"order": "Bhaiya alu 4 kg aur mirchi 2 kg, mirchi mat bhejna", "answer": [{"item": "potato", "quantity": 4, "unit": "kg"}]}
+{"order": "kal chhutti, Bhaiya 2 kg chole aur half dozen aam bhej do", "answer": [{"item": "chickpeas", "quantity": 2, "unit": "kg"}, {"item": "mango", "quantity": 0.5, "unit": "dozen"}]}
+{"order": "dedh kilo seb de dijiye", "answer": [{"item": "apple", "quantity": 1.5, "unit": "kg"}], "type": "half kilo"}
+{"order": "nimbu 3 aur do litre tel", "answer": [{"item": "lemon", "quantity": 3, "unit": "piece"}, {"item": "oil", "quantity": 2, "unit": "litre"}]}
+{"order": "cheeni do kg, teen kg patta gobhi", "answer": [{"item": "sugar", "quantity": 2, "unit": "kg"}, {"item": "cabbage", "quantity": 3, "unit": "kg"}]}
+{"order": "char kilo alu", "answer": [{"item": "potato", "quantity": 4, "unit": "kg"}]}
+{"order": "mera order kahan hai", "answer": []}
+{"order": "mujhe do kilo panir, nahi 1 kg", "answer": [{"item": "paneer", "quantity": 1, "unit": "kg"}]}
+{"order": "mummy ne bola, Bhaiya poha das pkt aur 4 litre tel bhej do", "answer": [{"item": "poha", "quantity": 10, "unit": "packet"}, {"item": "oil", "quantity": 4, "unit": "litre"}]}
+{"order": "mujhe 5 toothpaste chahiye", "answer": [{"item": "toothpaste", "quantity": 5, "unit": "piece"}]}
+{"order": "gate pe rakh dena", "answer": []}
+{"order": "mujhe biscuit teen pkt, do kg aloo, 1 litre tel dena", "answer": [{"item": "biscuit", "quantity": 3, "unit": "packet"}, {"item": "potato", "quantity": 2, "unit": "kg"}, {"item": "oil", "quantity": 1, "unit": "litre"}]}
+{"order": "please pav 5 pkt, das kg chana", "answer": [{"item": "bread", "quantity": 5, "unit": "packet"}, {"item": "chickpeas", "quantity": 10, "unit": "kg"}]}
+{"order": "Bhaiya mirchi half kg, arre nahi aadha kilo", "answer": [{"item": "green chilli", "quantity": 0.5, "unit": "kg"}]}
+{"order": "Bhaiya teen kg gajar chahiye", "answer": [{"item": "carrot", "quantity": 3, "unit": "kg"}]}
+{"order": "mujhe 3 packet dahi, dhania 3 bunch, tel 3 litre, dhania cancel", "answer": [{"item": "curd", "quantity": 3, "unit": "packet"}, {"item": "oil", "quantity": 3, "unit": "litre"}]}
+{"order": "udhaar likh lo", "answer": []}
+{"order": "please dahi 10 kilo, adrak 100 gram, 10 kg matar dena", "answer": [{"item": "curd", "quantity": 10, "unit": "kg"}, {"item": "ginger", "quantity": 100, "unit": "g"}, {"item": "peas", "quantity": 10, "unit": "kg"}]}
+{"order": "please dedh kg santre", "answer": [{"item": "orange", "quantity": 1.5, "unit": "kg"}]}
+{"order": "mujhe hari mirch 100 gram bhej do", "answer": [{"item": "green chilli", "quantity": 100, "unit": "g"}]}
+{"order": "Bhaiya do kg bhindi", "answer": [{"item": "okra", "quantity": 2, "unit": "kg"}]}
+{"order": "please das kg cheeni aur das kg atta aur tamater dhai kilo", "answer": [{"item": "sugar", "quantity": 10, "unit": "kg"}, {"item": "flour", "quantity": 10, "unit": "kg"}, {"item": "tomato", "quantity": 2.5, "unit": "kg"}]}
+{"order": "Bhaiya 3 dozen kela, sorry teen dozen", "answer": [{"item": "banana", "quantity": 3, "unit": "dozen"}]}
+{"order": "santre do dozen chahiye", "answer": [{"item": "orange", "quantity": 2, "unit": "dozen"}]}
+{"order": "paav kilo lahsun", "answer": [{"item": "garlic", "quantity": 0.25, "unit": "kg"}]}
+{"order": "dahi 1 pkt, paanch bunch dhaniya, tamatar do kilo", "answer": [{"item": "curd", "quantity": 1, "unit": "packet"}, {"item": "coriander", "quantity": 5, "unit": "bunch"}, {"item": "tomato", "quantity": 2, "unit": "kg"}]}
+{"order": "aadha litre doodh, bread paanch pkt, bread hata do", "answer": [{"item": "milk", "quantity": 0.5, "unit": "litre"}]}
+{"order": "Bhaiya do kilo saib chahiye", "answer": [{"item": "apple", "quantity": 2, "unit": "kg"}]}
+{"order": "Bhaiya 4 kilo chawal, arre nahi 2 kilo", "answer": [{"item": "rice", "quantity": 2, "unit": "kg"}]}
+{"order": "shampoo 4, toothpaste teen, paanch kilo alu dena", "answer": [{"item": "shampoo", "quantity": 4, "unit": "piece"}, {"item": "toothpaste", "quantity": 3, "unit": "piece"}, {"item": "potato", "quantity": 5, "unit": "kg"}]}
+{"order": "ek darjan santre bhej do", "answer": [{"item": "orange", "quantity": 1, "unit": "dozen"}]}
+{"order": "mummy ne bola 1 kilo dal aur 5 kilo chawal", "answer": [{"item": "lentils", "quantity": 1, "unit": "kg"}, {"item": "rice", "quantity": 5, "unit": "kg"}], "type": "many items"}
+{"order": "250 gram paneer chahiye", "answer": [{"item": "paneer", "quantity": 250, "unit": "g"}], "type": "half kilo"}
+{"order": "chaval 3 kilo, poha 1 kilo, ek packet jeera chahiye", "answer": [{"item": "rice", "quantity": 3, "unit": "kg"}, {"item": "poha", "quantity": 1, "unit": "kg"}, {"item": "cumin", "quantity": 1, "unit": "packet"}]}
+{"order": "Bhaiya mirchi 3 kilo, daal 2 kg, gajar 3 kilo, gajar cancel", "answer": [{"item": "green chilli", "quantity": 3, "unit": "kg"}, {"item": "lentils", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe daal 2 kg bhej do", "answer": [{"item": "lentils", "quantity": 2, "unit": "kg"}]}
+{"order": "please toothpaste do, nimboo 1 dena, achhe wale", "answer": [{"item": "toothpaste", "quantity": 2, "unit": "piece"}, {"item": "lemon", "quantity": 1, "unit": "piece"}]}
+{"order": "please coffee 4 pkt, chole das kg chahiye", "answer": [{"item": "coffee", "quantity": 4, "unit": "packet"}, {"item": "chickpeas", "quantity": 10, "unit": "kg"}]}
+{"order": "aadha kg tamater aur ghee 10 litre, tamater mat dena", "answer": [{"item": "ghee", "quantity": 10, "unit": "litre"}]}
+{"order": "dhaniya 1 bunch dena", "answer": [{"item": "coriander", "quantity": 1, "unit": "bunch"}]}
+{"order": "noodles das pkt, nahi ek packet", "answer": [{"item": "noodles", "quantity": 1, "unit": "packet"}]}
+{"order": "paanch packet jeera, nahi 1 packet", "answer": [{"item": "cumin", "quantity": 1, "unit": "packet"}]}
+{"order": "Bhaiya 500 gram lahsun", "answer": [{"item": "garlic", "quantity": 500, "unit": "g"}]}
+{"order": "mujhe aloo ek kilo aur chana aadha kilo aur char pkt namak, namak hata do", "answer": [{"item": "potato", "quantity": 1, "unit": "kg"}, {"item": "chickpeas", "quantity": 0.5, "unit": "kg"}]}
+{"order": "please noodles 4 pkt, nahi do pkt", "answer": [{"item": "noodles", "quantity": 2, "unit": "packet"}]}
+{"order": "please half kilo dal aur 10 kilo phool gobhi aur chini 4 kilo dena", "answer": [{"item": "lentils", "quantity": 0.5, "unit": "kg"}, {"item": "cauliflower", "quantity": 10, "unit": "kg"}, {"item": "sugar", "quantity": 4, "unit": "kg"}]}
+{"order": "dhai kilo tamater dena", "answer": [{"item": "tomato", "quantity": 2.5, "unit": "kg"}]}
+{"order": "mujhe matar dedh kilo bhej do", "answer": [{"item": "peas", "quantity": 1.5, "unit": "kg"}]}
+{"order": "do nimboo bhej do", "answer": [{"item": "lemon", "quantity": 2, "unit": "piece"}]}
+{"order": "Bhaiya kela 5 darjan chahiye", "answer": [{"item": "banana", "quantity": 5, "unit": "dozen"}]}
+{"order": "please toothpaste 1 aur 250 gram haldi aur 3 kg dahi", "answer": [{"item": "toothpaste", "quantity": 1, "unit": "piece"}, {"item": "turmeric", "quantity": 250, "unit": "g"}, {"item": "curd", "quantity": 3, "unit": "kg"}]}
+{"order": "Bhaiya ek kilo gajar bhej do", "answer": [{"item": "carrot", "quantity": 1, "unit": "kg"}]}
+{"order": "mujhe char patta gobhi chahiye", "answer": [{"item": "cabbage", "quantity": 4, "unit": "piece"}]}
+{"order": "mujhe paanch sabun, ande 4 darjan bhej do", "answer": [{"item": "soap", "quantity": 5, "unit": "piece"}, {"item": "egg", "quantity": 4, "unit": "dozen"}]}
+{"order": "please bread char packet, paav kg baingan dena", "answer": [{"item": "bread", "quantity": 4, "unit": "packet"}, {"item": "brinjal", "quantity": 0.25, "unit": "kg"}]}
+{"order": "please bhindi aadha kg", "answer": [{"item": "okra", "quantity": 0.5, "unit": "kg"}]}
+{"order": "please aaloo ek kg aur biskut das pkt bhej do", "answer": [{"item": "potato", "quantity": 1, "unit": "kg"}, {"item": "biscuit", "quantity": 10, "unit": "packet"}]}
+{"order": "Bhaiya das bunch dhania, nahi 2 bunch", "answer": [{"item": "coriander", "quantity": 2, "unit": "bunch"}]}
+{"order": "please chawal char kg bhej do", "answer": [{"item": "rice", "quantity": 4, "unit": "kg"}]}
+{"order": "main bahar hoon, please das kg ghee dena", "answer": [{"item": "ghee", "quantity": 10, "unit": "kg"}]}
+{"order": "chutti kab hai aapki", "answer": []}
+{"order": "dedh kilo adrak, das pkt chai patti dena", "answer": [{"item": "ginger", "quantity": 1.5, "unit": "kg"}, {"item": "tea", "quantity": 10, "unit": "packet"}]}
+{"order": "ek minute ruko", "answer": []}
+{"order": "3 packet pav, tamater 10 kg dena, taaza dena", "answer": [{"item": "bread", "quantity": 3, "unit": "packet"}, {"item": "tomato", "quantity": 10, "unit": "kg"}]}
+{"order": "aaj party hai, matar dedh kg aur do kg atta bhej do", "answer": [{"item": "peas", "quantity": 1.5, "unit": "kg"}, {"item": "flour", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe 10 darjan anda dena", "answer": [{"item": "egg", "quantity": 10, "unit": "dozen"}]}
+{"order": "haan aa jao", "answer": []}
+{"order": "4 packet bread", "answer": [{"item": "bread", "quantity": 4, "unit": "packet"}]}
+{"order": "please paanch darjan kela aur 2 kg adrak, kela hata do", "answer": [{"item": "ginger", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe gobhi do, 3 ande dena", "answer": [{"item": "cauliflower", "quantity": 2, "unit": "piece"}, {"item": "egg", "quantity": 3, "unit": "piece"}]}
+{"order": "please paneer 250 gram", "answer": [{"item": "paneer", "quantity": 250, "unit": "g"}]}
+{"order": "kal ka bill galat tha", "answer": []}
+{"order": "tamatar kharab the", "answer": []}
+{"order": "saib ek kg aur half kilo aam chahiye", "answer": [{"item": "apple", "quantity": 1, "unit": "kg"}, {"item": "mango", "quantity": 0.5, "unit": "kg"}]}
+{"order": "Bhaiya namak paanch pkt aur saib 1 kilo, saib cancel", "answer": [{"item": "salt", "quantity": 5, "unit": "packet"}]}
+{"order": "mutter aadha kilo, 3 bunch dhaniya, dhaniya hata do", "answer": [{"item": "peas", "quantity": 0.5, "unit": "kg"}]}
+{"order": "please das dozen anda aur ghee 1 kg dena", "answer": [{"item": "egg", "quantity": 10, "unit": "dozen"}, {"item": "ghee", "quantity": 1, "unit": "kg"}]}
+{"order": "Bhaiya tamatar 3 kilo, tel 4 litre dena, paise kal dunga", "answer": [{"item": "tomato", "quantity": 3, "unit": "kg"}, {"item": "oil", "quantity": 4, "unit": "litre"}]}
+{"order": "mujhe paanch pkt biskut chahiye", "answer": [{"item": "biscuit", "quantity": 5, "unit": "packet"}]}
+{"order": "biscuit 3 packet chahiye", "answer": [{"item": "biscuit", "quantity": 3, "unit": "packet"}]}
+{"order": "Namaste bhaiya, kaise ho", "answer": []}
+{"order": "mujhe doodh das pkt, adrak teen kg, toothpaste char dena", "answer": [{"item": "milk", "quantity": 10, "unit": "packet"}, {"item": "ginger", "quantity": 3, "unit": "kg"}, {"item": "toothpaste", "quantity": 4, "unit": "piece"}]}
+{"order": "teen shampoo, sabun 1", "answer": [{"item": "shampoo", "quantity": 3, "unit": "piece"}, {"item": "soap", "quantity": 1, "unit": "piece"}]}
+{"order": "1 litre doodh, aadha kg alu, butter teen pkt dena", "answer": [{"item": "milk", "quantity": 1, "unit": "litre"}, {"item": "potato", "quantity": 0.5, "unit": "kg"}, {"item": "butter", "quantity": 3, "unit": "packet"}]}
+{"order": "please aata do kilo aur ghee half kg, ghee mat dena", "answer": [{"item": "flour", "quantity": 2, "unit": "kg"}]}
+{"order": "2 kelo aalu n 1 kelo pyaz", "answer": [{"item": "potato", "quantity": 2, "unit": "kg"}, {"item": "onion", "quantity": 1, "unit": "kg"}], "type": "spelling"}
+{"order": "delivery boy ka number do", "answer": []}
+{"order": "5 pkt jeera aur matar paanch kg bhej do", "answer": [{"item": "cumin", "quantity": 5, "unit": "packet"}, {"item": "peas", "quantity": 5, "unit": "kg"}]}
+{"order": "paise bhej diye hain", "answer": []}
+{"order": "2 packet coffee aur baingan do kilo bhej do", "answer": [{"item": "coffee", "quantity": 2, "unit": "packet"}, {"item": "brinjal", "quantity": 2, "unit": "kg"}]}
+{"order": "please shampoo teen aur 4 packet haldi aur bread teen pkt dena", "answer": [{"item": "shampoo", "quantity": 3, "unit": "piece"}, {"item": "turmeric", "quantity": 4, "unit": "packet"}, {"item": "bread", "quantity": 3, "unit": "packet"}]}
+{"order": "please gobhi paanch, 5 kilo chole, tel do litre, gobhi mat dena", "answer": [{"item": "chickpeas", "quantity": 5, "unit": "kg"}, {"item": "oil", "quantity": 2, "unit": "litre"}]}
+{"order": "Bhaiya 500 gram haldi, 1 shampoo bhej do", "answer": [{"item": "turmeric", "quantity": 500, "unit": "g"}, {"item": "shampoo", "quantity": 1, "unit": "piece"}]}
+{"order": "aaj party hai, mujhe mirchi 3 kilo", "answer": [{"item": "green chilli", "quantity": 3, "unit": "kg"}]}
+{"order": "mujhe 10 packet bread", "answer": [{"item": "bread", "quantity": 10, "unit": "packet"}]}
+{"order": "saman kab tak aayega", "answer": []}
+{"order": "please matar das kilo, das kilo seb bhej do", "answer": [{"item": "peas", "quantity": 10, "unit": "kg"}, {"item": "apple", "quantity": 10, "unit": "kg"}]}
+{"order": "kal chhutti, Bhaiya namak 10 pkt aur gajar paanch kilo chahiye", "answer": [{"item": "salt", "quantity": 10, "unit": "packet"}, {"item": "carrot", "quantity": 5, "unit": "kg"}]}
+{"order": "mujhe dahi 5 pkt, 10 kg palak bhej do", "answer": [{"item": "curd", "quantity": 5, "unit": "packet"}, {"item": "spinach", "quantity": 10, "unit": "kg"}]}
+{"order": "seb ek kg bhej do", "answer": [{"item": "apple", "quantity": 1, "unit": "kg"}]}
+{"order": "adrak 5 kilo bhej do", "answer": [{"item": "ginger", "quantity": 5, "unit": "kg"}]}
+{"order": "butter char packet aur teen kg paneer dena", "answer": [{"item": "butter", "quantity": 4, "unit": "packet"}, {"item": "paneer", "quantity": 3, "unit": "kg"}]}
+{"order": "mujhe panir 3 kilo aur aadha litre tel bhej do", "answer": [{"item": "paneer", "quantity": 3, "unit": "kg"}, {"item": "oil", "quantity": 0.5, "unit": "litre"}]}
+{"order": "toothpaste 5, baingan 5 kg bhej do bachhon ke liye", "answer": [{"item": "toothpaste", "quantity": 5, "unit": "piece"}, {"item": "brinjal", "quantity": 5, "unit": "kg"}]}
+{"order": "1 packet coffee aur kela 3 darjan aur paanch sabun chahiye", "answer": [{"item": "coffee", "quantity": 1, "unit": "packet"}, {"item": "banana", "quantity": 3, "unit": "dozen"}, {"item": "soap", "quantity": 5, "unit": "piece"}]}
+{"order": "do nimbu, haldi 500 gram dena", "answer": [{"item": "lemon", "quantity": 2, "unit": "piece"}, {"item": "turmeric", "quantity": 500, "unit": "g"}]}
+{"order": "kanda 10 kilo dena", "answer": [{"item": "onion", "quantity": 10, "unit": "kg"}]}
+{"order": "mujhe 2 dozen ande aur tamatar 3 kilo aur adrak 200 gram bhej do", "answer": [{"item": "egg", "quantity": 2, "unit": "dozen"}, {"item": "tomato", "quantity": 3, "unit": "kg"}, {"item": "ginger", "quantity": 200, "unit": "g"}]}
+{"order": "Bhaiya tamater 5 kilo aur 5 litre tel", "answer": [{"item": "tomato", "quantity": 5, "unit": "kg"}, {"item": "oil", "quantity": 5, "unit": "litre"}]}
+{"order": "please 100 gram haldi bhej do", "answer": [{"item": "turmeric", "quantity": 100, "unit": "g"}]}
+{"order": "atta 2 kg aur 200 gram adrak bhej do", "answer": [{"item": "flour", "quantity": 2, "unit": "kg"}, {"item": "ginger", "quantity": 200, "unit": "g"}]}
+{"order": "ek pkt panir, sorry char packet", "answer": [{"item": "paneer", "quantity": 4, "unit": "packet"}]}
+{"order": "Bhaiya butter 250 gram, arre nahi 200 gram", "answer": [{"item": "butter", "quantity": 200, "unit": "g"}]}
+{"order": "please char kilo saib", "answer": [{"item": "apple", "quantity": 4, "unit": "kg"}]}
+{"order": "suno bhaiya, mujhe santra dhai kg aur 2 shampoo", "answer": [{"item": "orange", "quantity": 2.5, "unit": "kg"}, {"item": "shampoo", "quantity": 2, "unit": "piece"}]}
+{"order": "please alu 5 kilo dena", "answer": [{"item": "potato", "quantity": 5, "unit": "kg"}]}
+{"order": "mujhe do sabun, dhai kilo pyaaz chahiye bachhon ke liye", "answer": [{"item": "soap", "quantity": 2, "unit": "piece"}, {"item": "onion", "quantity": 2.5, "unit": "kg"}]}
+{"order": "mujhe 100 gram butter", "answer": [{"item": "butter", "quantity": 100, "unit": "g"}]}
+{"order": "aaj party hai, Bhaiya tamatar 3 kg, ek kg poha chahiye", "answer": [{"item": "tomato", "quantity": 3, "unit": "kg"}, {"item": "poha", "quantity": 1, "unit": "kg"}]}
+{"order": "paav kilo hari mirch aur aadha kilo adrak", "answer": [{"item": "green chilli", "quantity": 0.25, "unit": "kg"}, {"item": "ginger", "quantity": 0.5, "unit": "kg"}], "type": "half kilo"}
+{"order": "Bhaiya nimboo das aur palak ek kilo aur 3 kilo aata chahiye", "answer": [{"item": "lemon", "quantity": 10, "unit": "piece"}, {"item": "spinach", "quantity": 1, "unit": "kg"}, {"item": "flour", "quantity": 3, "unit": "kg"}]}
+{"order": "mujhe 4 kg seb, kela 2 dozen chahiye", "answer": [{"item": "apple", "quantity": 4, "unit": "kg"}, {"item": "banana", "quantity": 2, "unit": "dozen"}]}
+{"order": "Bhaiya toothpaste paanch bhej do", "answer": [{"item": "toothpaste", "quantity": 5, "unit": "piece"}]}
+{"order": "jaldi hai, Bhaiya char kg chole, 2 bunch dhania dena", "answer": [{"item": "chickpeas", "quantity": 4, "unit": "kg"}, {"item": "coriander", "quantity": 2, "unit": "bunch"}]}
+{"order": "daal 5 kilo aur chole aadha kg aur dhaniya ek bunch dena", "answer": [{"item": "lentils", "quantity": 5, "unit": "kg"}, {"item": "chickpeas", "quantity": 0.5, "unit": "kg"}, {"item": "coriander", "quantity": 1, "unit": "bunch"}]}
+{"order": "ghar ka address badal gaya hai", "answer": []}
+{"order": "dhai kg aata", "answer": [{"item": "flour", "quantity": 2.5, "unit": "kg"}]}
+{"order": "aap holi pe khule rahoge kya", "answer": []}
+{"order": "mujhe 10 packet pav aur ande char, pav hata do", "answer": [{"item": "egg", "quantity": 4, "unit": "piece"}]}
+{"order": "Bhaiya 3 kg ghee, half kilo kanda, 500 gram lehsun bhej do", "answer": [{"item": "ghee", "quantity": 3, "unit": "kg"}, {"item": "onion", "quantity": 0.5, "unit": "kg"}, {"item": "garlic", "quantity": 500, "unit": "g"}]}
+{"order": "please ek bunch dhania dena", "answer": [{"item": "coriander", "quantity": 1, "unit": "bunch"}]}
+{"order": "Bhaiya paav kilo panir, 2 anda, 5 kilo ghee dena", "answer": [{"item": "paneer", "quantity": 0.25, "unit": "kg"}, {"item": "egg", "quantity": 2, "unit": "piece"}, {"item": "ghee", "quantity": 5, "unit": "kg"}]}
+{"order": "Bhaiya paav kg baingan dena", "answer": [{"item": "brinjal", "quantity": 0.25, "unit": "kg"}]}
+{"order": "mujhe aadha kg baingan aur das dozen kela aur toothpaste ek chahiye", "answer": [{"item": "brinjal", "quantity": 0.5, "unit": "kg"}, {"item": "banana", "quantity": 10, "unit": "dozen"}, {"item": "toothpaste", "quantity": 1, "unit": "piece"}]}
+{"order": "please 500 gram adrak", "answer": [{"item": "ginger", "quantity": 500, "unit": "g"}]}
+{"order": "kal chhutti, mujhe char kilo chawal aur ek packet bread bhej do", "answer": [{"item": "rice", "quantity": 4, "unit": "kg"}, {"item": "bread", "quantity": 1, "unit": "packet"}]}
+{"order": "please teen kilo lahsun aur chaval paav kilo bhej do, paise kal dunga", "answer": [{"item": "garlic", "quantity": 3, "unit": "kg"}, {"item": "rice", "quantity": 0.25, "unit": "kg"}]}
+{"order": "Bhaiya doodh 3 litre aur 1 packet biskut aur 10 nimbu, biskut nahi chahiye", "answer": [{"item": "milk", "quantity": 3, "unit": "litre"}, {"item": "lemon", "quantity": 10, "unit": "piece"}]}
+{"order": "bhindi do kg aur char kilo aaloo chahiye", "answer": [{"item": "okra", "quantity": 2, "unit": "kg"}, {"item": "potato", "quantity": 4, "unit": "kg"}]}
+{"order": "mujhe santre do kg aur dhania 4 bunch, santre nahi chahiye", "answer": [{"item": "coriander", "quantity": 4, "unit": "bunch"}]}
+{"order": "Bhaiya 1 kilo patta gobhi dena", "answer": [{"item": "cabbage", "quantity": 1, "unit": "kg"}]}
+{"order": "Bhaiya anda 10 darjan dena", "answer": [{"item": "egg", "quantity": 10, "unit": "dozen"}]}
+{"order": "baingan aadha kilo aur 1 kilo matar bhej do", "answer": [{"item": "brinjal", "quantity": 0.5, "unit": "kg"}, {"item": "peas", "quantity": 1, "unit": "kg"}]}
+{"order": "mujhe adrak 200 gram, lehsun 200 gram, do kilo chaval, lehsun mat dena", "answer": [{"item": "ginger", "quantity": 200, "unit": "g"}, {"item": "rice", "quantity": 2, "unit": "kg"}]}
+{"order": "Bhaiya 2 kilo chaval, chini 4 kg chahiye", "answer": [{"item": "rice", "quantity": 2, "unit": "kg"}, {"item": "sugar", "quantity": 4, "unit": "kg"}]}
+{"order": "please chawal teen kg, sorry dhai kg", "answer": [{"item": "rice", "quantity": 2.5, "unit": "kg"}]}
+{"order": "kal chhutti, mujhe do toothpaste, paanch pkt namak chahiye", "answer": [{"item": "toothpaste", "quantity": 2, "unit": "piece"}, {"item": "salt", "quantity": 5, "unit": "packet"}]}
+{"order": "please patta gobhi das kg, nahi paav kilo", "answer": [{"item": "cabbage", "quantity": 0.25, "unit": "kg"}]}
+{"order": "3 kg poha", "answer": [{"item": "poha", "quantity": 3, "unit": "kg"}]}
+{"order": "kele do dozen, thode pakke hue", "answer": [{"item": "banana", "quantity": 2, "unit": "dozen"}], "type": "dozen"}
+{"order": "please chaval paanch kilo, 2 kilo hari mirch chahiye", "answer": [{"item": "rice", "quantity": 5, "unit": "kg"}, {"item": "green chilli", "quantity": 2, "unit": "kg"}]}
+{"order": "please paav kilo baingan dena", "answer": [{"item": "brinjal", "quantity": 0.25, "unit": "kg"}]}
+{"order": "mujhe 2 kg adrak, aam dedh kilo, jeera 3 pkt", "answer": [{"item": "ginger", "quantity": 2, "unit": "kg"}, {"item": "mango", "quantity": 1.5, "unit": "kg"}, {"item": "cumin", "quantity": 3, "unit": "packet"}]}
+{"order": "mujhe dhaniya 3 bunch", "answer": [{"item": "coriander", "quantity": 3, "unit": "bunch"}]}
+{"order": "please aloo char kg, sorry teen kilo", "answer": [{"item": "potato", "quantity": 3, "unit": "kg"}]}
+{"order": "toothpaste ek aur tel half litre aur aaloo paanch kg dena", "answer": [{"item": "toothpaste", "quantity": 1, "unit": "piece"}, {"item": "oil", "quantity": 0.5, "unit": "litre"}, {"item": "potato", "quantity": 5, "unit": "kg"}]}
+{"order": "Bhaiya ek kilo tamatar dena", "answer": [{"item": "tomato", "quantity": 1, "unit": "kg"}], "type": "one item"}
+{"order": "Bhaiya 1 kg chole bhej do", "answer": [{"item": "chickpeas", "quantity": 1, "unit": "kg"}]}
+{"order": "please santra das darjan bhej do", "answer": [{"item": "orange", "quantity": 10, "unit": "dozen"}]}
+{"order": "char kilo saib, biskut 4 pkt, saib rehne do", "answer": [{"item": "biscuit", "quantity": 4, "unit": "packet"}]}
+{"order": "Bhaiya kele do darjan bhej do", "answer": [{"item": "banana", "quantity": 2, "unit": "dozen"}]}
+{"order": "please biscuit 10 packet, dedh kilo seb, 2 kg dahi chahiye", "answer": [{"item": "biscuit", "quantity": 10, "unit": "packet"}, {"item": "apple", "quantity": 1.5, "unit": "kg"}, {"item": "curd", "quantity": 2, "unit": "kg"}]}
+{"order": "please chawal ek kg, nahi 10 kg", "answer": [{"item": "rice", "quantity": 10, "unit": "kg"}]}
+{"order": "mujhe chaval das kilo", "answer": [{"item": "rice", "quantity": 10, "unit": "kg"}]}
+{"order": "mujhe 4 pkt pav aur shampoo 2 aur ek nimboo chahiye", "answer": [{"item": "bread", "quantity": 4, "unit": "packet"}, {"item": "shampoo", "quantity": 2, "unit": "piece"}, {"item": "lemon", "quantity": 1, "unit": "piece"}]}
+{"order": "Bhaiya dahi 4 kg, cheeni char kilo bhej do", "answer": [{"item": "curd", "quantity": 4, "unit": "kg"}, {"item": "sugar", "quantity": 4, "unit": "kg"}]}
+{"order": "please chole teen kg bhej do", "answer": [{"item": "chickpeas", "quantity": 3, "unit": "kg"}]}
+{"order": "dhania 2 bunch", "answer": [{"item": "coriander", "quantity": 2, "unit": "bunch"}]}
+{"order": "please chawal 4 kg aur kela ek dozen, chawal mat bhejna", "answer": [{"item": "banana", "quantity": 1, "unit": "dozen"}]}
+{"order": "3 kg lehsun, 10 packet namak bhej do", "answer": [{"item": "garlic", "quantity": 3, "unit": "kg"}, {"item": "salt", "quantity": 10, "unit": "packet"}]}
+{"order": "Bhaiya 3 pkt jeera aur paanch kilo bhindi aur namak 2 pkt, namak mat bhejna", "answer": [{"item": "cumin", "quantity": 3, "unit": "packet"}, {"item": "okra", "quantity": 5, "unit": "kg"}]}
+{"order": "please ek pkt paneer", "answer": [{"item": "paneer", "quantity": 1, "unit": "packet"}]}
+{"order": "mujhe biscuit 10 packet chahiye", "answer": [{"item": "biscuit", "quantity": 10, "unit": "packet"}]}
+{"order": "Bhaiya paneer char packet aur char kg lehsun aur 250 gram adrak dena", "answer": [{"item": "paneer", "quantity": 4, "unit": "packet"}, {"item": "garlic", "quantity": 4, "unit": "kg"}, {"item": "ginger", "quantity": 250, "unit": "g"}]}
+{"order": "main bahar hoon, Bhaiya daal paanch kg chahiye", "answer": [{"item": "lentils", "quantity": 5, "unit": "kg"}]}
+{"order": "Bhaiya do kilo saib, nahi aadha kilo", "answer": [{"item": "apple", "quantity": 0.5, "unit": "kg"}]}
+{"order": "please paav kilo baigan aur poha char kg", "answer": [{"item": "brinjal", "quantity": 0.25, "unit": "kg"}, {"item": "poha", "quantity": 4, "unit": "kg"}]}
+{"order": "3 sabun, adrak aadha kg, sabun nahi chahiye", "answer": [{"item": "ginger", "quantity": 0.5, "unit": "kg"}]}
+{"order": "1 kg alu aur poha aadha kg aur do kg patta gobhi, alu cancel", "answer": [{"item": "poha", "quantity": 0.5, "unit": "kg"}, {"item": "cabbage", "quantity": 2, "unit": "kg"}]}
+{"order": "please biscuit char packet, ek sabun, biscuit hata do", "answer": [{"item": "soap", "quantity": 1, "unit": "piece"}]}
+{"order": "mujhe bhindi teen kilo, nahi dhai kg", "answer": [{"item": "okra", "quantity": 2.5, "unit": "kg"}]}
+{"order": "mujhe 2 packet coffee aur dhania 5 bunch aur haldi 200 gram", "answer": [{"item": "coffee", "quantity": 2, "unit": "packet"}, {"item": "coriander", "quantity": 5, "unit": "bunch"}, {"item": "turmeric", "quantity": 200, "unit": "g"}]}
+{"order": "please das kilo kanda aur do pkt makkhan chahiye", "answer": [{"item": "onion", "quantity": 10, "unit": "kg"}, {"item": "butter", "quantity": 2, "unit": "packet"}]}
+{"order": "Bhaiya 1 kg baingan, sorry teen kg", "answer": [{"item": "brinjal", "quantity": 3, "unit": "kg"}]}
+{"order": "mujhe 3 kg phool gobhi bhej do", "answer": [{"item": "cauliflower", "quantity": 3, "unit": "kg"}]}
+{"order": "Bhaiya cheeni 4 kilo aur hari mirch 500 gram aur teen kg tamater dena", "answer": [{"item": "sugar", "quantity": 4, "unit": "kg"}, {"item": "green chilli", "quantity": 500, "unit": "g"}, {"item": "tomato", "quantity": 3, "unit": "kg"}]}
+{"order": "please adrak 200 gram", "answer": [{"item": "ginger", "quantity": 200, "unit": "g"}]}
+{"order": "paav kilo baigan", "answer": [{"item": "brinjal", "quantity": 0.25, "unit": "kg"}]}
+{"order": "please dahi char packet, arre nahi 4 pkt", "answer": [{"item": "curd", "quantity": 4, "unit": "packet"}]}
+{"order": "doodh do pkt bhej do", "answer": [{"item": "milk", "quantity": 2, "unit": "packet"}]}
+{"order": "Bhaiya bhindi das kg, nahi half kilo", "answer": [{"item": "okra", "quantity": 0.5, "unit": "kg"}]}
+{"order": "dhai kg aam dena", "answer": [{"item": "mango", "quantity": 2.5, "unit": "kg"}]}
+{"order": "mujhe coffee 5 pkt dena", "answer": [{"item": "coffee", "quantity": 5, "unit": "packet"}]}
+{"order": "paav kg pyaaz chahiye", "answer": [{"item": "onion", "quantity": 0.25, "unit": "kg"}]}
+{"order": "please adrak 10 kilo bhej do", "answer": [{"item": "ginger", "quantity": 10, "unit": "kg"}]}
+{"order": "do toothpaste bhej do", "answer": [{"item": "toothpaste", "quantity": 2, "unit": "piece"}]}
+{"order": "bread 4 packet, chaipatti paanch pkt, 3 toothpaste chahiye", "answer": [{"item": "bread", "quantity": 4, "unit": "packet"}, {"item": "tea", "quantity": 5, "unit": "packet"}, {"item": "toothpaste", "quantity": 3, "unit": "piece"}]}
+{"order": "dal 10 kilo, shampoo 1, dal cancel", "answer": [{"item": "shampoo", "quantity": 1, "unit": "piece"}]}
+{"order": "do kilo atta chahiye", "answer": [{"item": "flour", "quantity": 2, "unit": "kg"}], "type": "one item"}
+{"order": "Bhaiya shampoo 10 aur 250 gram jeera", "answer": [{"item": "shampoo", "quantity": 10, "unit": "piece"}, {"item": "cumin", "quantity": 250, "unit": "g"}]}
+{"order": "mujhe ghee 10 kilo dena", "answer": [{"item": "ghee", "quantity": 10, "unit": "kg"}]}
+{"order": "Bhaiya char kilo gajar aur toothpaste ek bhej do", "answer": [{"item": "carrot", "quantity": 4, "unit": "kg"}, {"item": "toothpaste", "quantity": 1, "unit": "piece"}]}
+{"order": "shampoo 5 bhej do", "answer": [{"item": "shampoo", "quantity": 5, "unit": "piece"}]}
+{"order": "mummy ne bola, Bhaiya 1 packet chaipatti", "answer": [{"item": "tea", "quantity": 1, "unit": "packet"}]}
+{"order": "toothpaste 2 chahiye", "answer": [{"item": "toothpaste", "quantity": 2, "unit": "piece"}]}
+{"order": "2 sabun aur 1 toothpaste bhej dena", "answer": [{"item": "soap", "quantity": 2, "unit": "piece"}, {"item": "toothpaste", "quantity": 1, "unit": "piece"}], "type": "many items"}
+{"order": "mujhe ghee 1 litre dena, achhe wale", "answer": [{"item": "ghee", "quantity": 1, "unit": "litre"}]}
+{"order": "Bhaiya 3 kilo ghee aur adrak half kilo bhej do", "answer": [{"item": "ghee", "quantity": 3, "unit": "kg"}, {"item": "ginger", "quantity": 0.5, "unit": "kg"}]}
+{"order": "kal chhutti, mujhe gajar 5 kilo, santra aadha darjan dena", "answer": [{"item": "carrot", "quantity": 5, "unit": "kg"}, {"item": "orange", "quantity": 0.5, "unit": "dozen"}]}
+{"order": "Bhaiya santre das darjan, nahi 4 darjan", "answer": [{"item": "orange", "quantity": 4, "unit": "dozen"}]}
+{"order": "Bhaiya ek shampoo bhej do", "answer": [{"item": "shampoo", "quantity": 1, "unit": "piece"}]}
+{"order": "please jeera 200 gram, mutter do kg dena", "answer": [{"item": "cumin", "quantity": 200, "unit": "g"}, {"item": "peas", "quantity": 2, "unit": "kg"}]}
+{"order": "ek kg tamatar, saib 2 kg, daal 5 kg", "answer": [{"item": "tomato", "quantity": 1, "unit": "kg"}, {"item": "apple", "quantity": 2, "unit": "kg"}, {"item": "lentils", "quantity": 5, "unit": "kg"}]}
+{"order": "please 4 kg adrak bhej do", "answer": [{"item": "ginger", "quantity": 4, "unit": "kg"}]}
+{"order": "Bhaiya 4 kg chini chahiye", "answer": [{"item": "sugar", "quantity": 4, "unit": "kg"}]}
+{"order": "please ande 3 dozen aur 3 kilo tamatar, tamatar mat bhejna", "answer": [{"item": "egg", "quantity": 3, "unit": "dozen"}]}
+{"order": "Bhaiya sabun do", "answer": [{"item": "soap", "quantity": 2, "unit": "piece"}]}
+{"order": "Bhaiya chaval do kg bhej do", "answer": [{"item": "rice", "quantity": 2, "unit": "kg"}]}
+{"order": "please cheeni ek kg", "answer": [{"item": "sugar", "quantity": 1, "unit": "kg"}]}
+{"order": "aaj dukaan band hai kya", "answer": []}
+{"order": "Bhaiya pav 5 pkt, nahi 10 pkt", "answer": [{"item": "bread", "quantity": 10, "unit": "packet"}]}
+{"order": "pav 4 packet, 3 nimboo, paise kal dunga", "answer": [{"item": "bread", "quantity": 4, "unit": "packet"}, {"item": "lemon", "quantity": 3, "unit": "piece"}]}
+{"order": "Bhaiya do packet dudh, sorry ek pkt", "answer": [{"item": "milk", "quantity": 1, "unit": "packet"}]}
+{"order": "tamatar 5 kg chahiye", "answer": [{"item": "tomato", "quantity": 5, "unit": "kg"}]}
+{"order": "please 1 pkt doodh, dedh kilo palak dena, achhe wale", "answer": [{"item": "milk", "quantity": 1, "unit": "packet"}, {"item": "spinach", "quantity": 1.5, "unit": "kg"}]}
+{"order": "mujhe matar dedh kilo bhej do bachhon ke liye", "answer": [{"item": "peas", "quantity": 1.5, "unit": "kg"}]}
+{"order": "jaldi hai, mujhe nimboo 5 bhej do", "answer": [{"item": "lemon", "quantity": 5, "unit": "piece"}]}
+{"order": "mujhe santra dedh kilo", "answer": [{"item": "orange", "quantity": 1.5, "unit": "kg"}]}
+{"order": "please dedh kg santra", "answer": [{"item": "orange", "quantity": 1.5, "unit": "kg"}]}
+{"order": "toothpaste do aur paanch kilo matar aur dal half kilo dena", "answer": [{"item": "toothpaste", "quantity": 2, "unit": "piece"}, {"item": "peas", "quantity": 5, "unit": "kg"}, {"item": "lentils", "quantity": 0.5, "unit": "kg"}]}
+{"order": "Bhaiya dhaniya 4 bunch dena", "answer": [{"item": "coriander", "quantity": 4, "unit": "bunch"}]}
+{"order": "dedh kg cheeni dena", "answer": [{"item": "sugar", "quantity": 1.5, "unit": "kg"}]}
+{"order": "Bhaiya do kg santra bhej do", "answer": [{"item": "orange", "quantity": 2, "unit": "kg"}]}
+{"order": "panir 500 gram aur paanch dozen santra aur dhai kilo atta, atta mat bhejna", "answer": [{"item": "paneer", "quantity": 500, "unit": "g"}, {"item": "orange", "quantity": 5, "unit": "dozen"}]}
+{"order": "jaldi hai, mujhe ek packet butter, jeera 250 gram bhej do", "answer": [{"item": "butter", "quantity": 1, "unit": "packet"}, {"item": "cumin", "quantity": 250, "unit": "g"}]}
+{"order": "gajar paanch kg, arre nahi teen kilo", "answer": [{"item": "carrot", "quantity": 3, "unit": "kg"}]}
+{"order": "please paanch litre tel dena", "answer": [{"item": "oil", "quantity": 5, "unit": "litre"}]}
+{"order": "Bhaiya gobhi das aur anda teen dozen", "answer": [{"item": "cauliflower", "quantity": 10, "unit": "piece"}, {"item": "egg", "quantity": 3, "unit": "dozen"}]}
+{"order": "mujhe teen sabun, paneer 500 gram, sabun mat dena", "answer": [{"item": "paneer", "quantity": 500, "unit": "g"}]}
+{"order": "Eid mubarak", "answer": []}
+{"order": "please 5 kg tamater, nahi 1 kg", "answer": [{"item": "tomato", "quantity": 1, "unit": "kg"}]}
+{"order": "1 phool gobhi, arre nahi 3", "answer": [{"item": "cauliflower", "quantity": 3, "unit": "piece"}]}
+{"order": "bhaiya aaj bahut garmi hai", "answer": []}
+{"order": "mutter 4 kg bhej do", "answer": [{"item": "peas", "quantity": 4, "unit": "kg"}]}
+{"order": "tel 4 litre, 2 kilo palak, ek kilo gajar bhej do", "answer": [{"item": "oil", "quantity": 4, "unit": "litre"}, {"item": "spinach", "quantity": 2, "unit": "kg"}, {"item": "carrot", "quantity": 1, "unit": "kg"}]}
+{"order": "mujhe saib paav kg, nahi das kg", "answer": [{"item": "apple", "quantity": 10, "unit": "kg"}]}
+{"order": "hari mirch do kg aur 1 pkt dudh chahiye", "answer": [{"item": "green chilli", "quantity": 2, "unit": "kg"}, {"item": "milk", "quantity": 1, "unit": "packet"}]}
+{"order": "please paanch dozen aam bhej do", "answer": [{"item": "mango", "quantity": 5, "unit": "dozen"}]}
+{"order": "pyaaz ka rate kya hai", "answer": []}
+{"order": "mujhe char dozen aam, arre nahi paanch darjan", "answer": [{"item": "mango", "quantity": 5, "unit": "dozen"}]}
+{"order": "please cheeni 2 kilo bhej do", "answer": [{"item": "sugar", "quantity": 2, "unit": "kg"}]}
+{"order": "mujhe aata half kg aur coffee ek pkt aur 3 kilo mutter", "answer": [{"item": "flour", "quantity": 0.5, "unit": "kg"}, {"item": "coffee", "quantity": 1, "unit": "packet"}, {"item": "peas", "quantity": 3, "unit": "kg"}]}
+{"order": "seb meethe hain kya", "answer": []}
+{"order": "please das packet chaipatti", "answer": [{"item": "tea", "quantity": 10, "unit": "packet"}]}
+{"order": "mujhe chana char kg aur lahsun 500 gram, lahsun mat bhejna", "answer": [{"item": "chickpeas", "quantity": 4, "unit": "kg"}]}
+{"order": "Bhaiya das kg dal", "answer": [{"item": "lentils", "quantity": 10, "unit": "kg"}]}
+{"order": "please teen pkt namak, santra 5 dozen, 10 pkt haldi chahiye", "answer": [{"item": "salt", "quantity": 3, "unit": "packet"}, {"item": "orange", "quantity": 5, "unit": "dozen"}, {"item": "turmeric", "quantity": 10, "unit": "packet"}]}
+{"order": "please dhai kg daal aur 200 gram panir chahiye", "answer": [{"item": "lentils", "quantity": 2.5, "unit": "kg"}, {"item": "paneer", "quantity": 200, "unit": "g"}]}
+{"order": "jaldi hai, aadha kg gobhi aur butter 100 gram dena", "answer": [{"item": "cauliflower", "quantity": 0.5, "unit": "kg"}, {"item": "butter", "quantity": 100, "unit": "g"}]}
+{"order": "please sabun teen chahiye", "answer": [{"item": "soap", "quantity": 3, "unit": "piece"}]}
+{"order": "please jeera 1 packet", "answer": [{"item": "cumin", "quantity": 1, "unit": "packet"}]}
+{"order": "please teen litre dudh, 1 pkt biskut dena", "answer": [{"item": "milk", "quantity": 3, "unit": "litre"}, {"item": "biscuit", "quantity": 1, "unit": "packet"}]}
+{"order": "kal chhutti, Bhaiya do patta gobhi, coffee 3 pkt dena", "answer": [{"item": "cabbage", "quantity": 2, "unit": "piece"}, {"item": "coffee", "quantity": 3, "unit": "packet"}]}
+{"order": "mujhe dhai kilo saib aur paanch dozen kela, saib nahi chahiye", "answer": [{"item": "banana", "quantity": 5, "unit": "dozen"}]}
+{"order": "char pkt chai patti chahiye", "answer": [{"item": "tea", "quantity": 4, "unit": "packet"}]}
+{"order": "Bhaiya aam char kg, patta gobhi 3 kilo, 10 nimboo dena", "answer": [{"item": "mango", "quantity": 4, "unit": "kg"}, {"item": "cabbage", "quantity": 3, "unit": "kg"}, {"item": "lemon", "quantity": 10, "unit": "piece"}]}
+{"order": "1 kg baigan, gobhi ek kilo, half kilo chawal, baigan cancel", "answer": [{"item": "cauliflower", "quantity": 1, "unit": "kg"}, {"item": "rice", "quantity": 0.5, "unit": "kg"}]}
+{"order": "please lehsun paanch kilo aur atta das kilo aur adrak half kilo dena", "answer": [{"item": "garlic", "quantity": 5, "unit": "kg"}, {"item": "flour", "quantity": 10, "unit": "kg"}, {"item": "ginger", "quantity": 0.5, "unit": "kg"}]}
+{"order": "Bhaiya dahi 5 packet", "answer": [{"item": "curd", "quantity": 5, "unit": "packet"}]}
+{"order": "suno bhaiya, Bhaiya paav kg pyaaz", "answer": [{"item": "onion", "quantity": 0.25, "unit": "kg"}]}
+{"order": "mujhe coffee ek pkt aur jeera 500 gram chahiye, taaza dena", "answer": [{"item": "coffee", "quantity": 1, "unit": "packet"}, {"item": "cumin", "quantity": 500, "unit": "g"}]}
+{"order": "Bhaiya teen kg dahi, 4 kilo aloo bhej do", "answer": [{"item": "curd", "quantity": 3, "unit": "kg"}, {"item": "potato", "quantity": 4, "unit": "kg"}]}
+{"order": "mujhe do nimbu bhej do", "answer": [{"item": "lemon", "quantity": 2, "unit": "piece"}]}
+{"order": "Bhaiya chaipatti 4 packet aur teen litre tel aur teen packet haldi chahiye", "answer": [{"item": "tea", "quantity": 4, "unit": "packet"}, {"item": "oil", "quantity": 3, "unit": "litre"}, {"item": "turmeric", "quantity": 3, "unit": "packet"}]}
+{"order": "kanda ek kilo aur das kg daal bhej do, paise kal dunga", "answer": [{"item": "onion", "quantity": 1, "unit": "kg"}, {"item": "lentils", "quantity": 10, "unit": "kg"}]}
+{"order": "main bahar hoon, Bhaiya shampoo ek, aadha dozen kela bhej do", "answer": [{"item": "shampoo", "quantity": 1, "unit": "piece"}, {"item": "banana", "quantity": 0.5, "unit": "dozen"}]}
+{"order": "jaldi hai, please nimbu char, 2 dozen kele bhej do", "answer": [{"item": "lemon", "quantity": 4, "unit": "piece"}, {"item": "banana", "quantity": 2, "unit": "dozen"}]}
+{"order": "Bhaiya 3 sabun, nahi 1", "answer": [{"item": "soap", "quantity": 1, "unit": "piece"}]}
+{"order": "mujhe das kilo chaval", "answer": [{"item": "rice", "quantity": 10, "unit": "kg"}]}
+{"order": "Bhaiya 1 kilo baingan, phool gobhi 3, phool gobhi nahi chahiye", "answer": [{"item": "brinjal", "quantity": 1, "unit": "kg"}]}
+{"order": "mujhe adrak char kg bhej do", "answer": [{"item": "ginger", "quantity": 4, "unit": "kg"}]}
+{"order": "Bhaiya noodles paanch pkt dena, paise kal dunga", "answer": [{"item": "noodles", "quantity": 5, "unit": "packet"}]}
+{"order": "Bhaiya 4 packet coffee aur gajar paanch kilo aur chawal 4 kg, gajar rehne do", "answer": [{"item": "coffee", "quantity": 4, "unit": "packet"}, {"item": "rice", "quantity": 4, "unit": "kg"}]}
+{"order": "dhai kilo bhindi aur das shampoo aur 100 gram makkhan dena", "answer": [{"item": "okra", "quantity": 2.5, "unit": "kg"}, {"item": "shampoo", "quantity": 10, "unit": "piece"}, {"item": "butter", "quantity": 100, "unit": "g"}]}
+{"order": "please 200 gram panir", "answer": [{"item": "paneer", "quantity": 200, "unit": "g"}]}
+{"order": "baigan aadha kilo, toothpaste char, aam das darjan dena", "answer": [{"item": "brinjal", "quantity": 0.5, "unit": "kg"}, {"item": "toothpaste", "quantity": 4, "unit": "piece"}, {"item": "mango", "quantity": 10, "unit": "dozen"}]}
+{"order": "ek kilo ghee", "answer": [{"item": "ghee", "quantity": 1, "unit": "kg"}]}
+{"order": "please 500 gram jeera chahiye", "answer": [{"item": "cumin", "quantity": 500, "unit": "g"}]}
+{"order": "please dhai kilo dal, 4 bunch dhaniya chahiye", "answer": [{"item": "lentils", "quantity": 2.5, "unit": "kg"}, {"item": "coriander", "quantity": 4, "unit": "bunch"}]}
+{"order": "kitna paisa hua total", "answer": []}
+{"order": "aaj party hai, 2 sabun", "answer": [{"item": "soap", "quantity": 2, "unit": "piece"}]}
+{"order": "Bhaiya char kilo baigan aur 3 litre dudh dena, shaam tak", "answer": [{"item": "brinjal", "quantity": 4, "unit": "kg"}, {"item": "milk", "quantity": 3, "unit": "litre"}]}
+{"order": "2 kilo saib, shampoo paanch", "answer": [{"item": "apple", "quantity": 2, "unit": "kg"}, {"item": "shampoo", "quantity": 5, "unit": "piece"}]}
+{"order": "kal chhutti, tel ek litre chahiye", "answer": [{"item": "oil", "quantity": 1, "unit": "litre"}]}
+{"order": "coffee paanch packet, nahi teen packet", "answer": [{"item": "coffee", "quantity": 3, "unit": "packet"}]}
+{"order": "mujhe tel 1 litre, sorry ek litre", "answer": [{"item": "oil", "quantity": 1, "unit": "litre"}]}
+{"order": "Bhaiya seb ek kilo aur dhai kg palak", "answer": [{"item": "apple", "quantity": 1, "unit": "kg"}, {"item": "spinach", "quantity": 2.5, "unit": "kg"}]}
+{"order": "tel das litre aur namak ek pkt aur dal do kilo bhej do", "answer": [{"item": "oil", "quantity": 10, "unit": "litre"}, {"item": "salt", "quantity": 1, "unit": "packet"}, {"item": "lentils", "quantity": 2, "unit": "kg"}]}
+{"order": "Bhaiya chawal 5 kg, do kilo dahi chahiye", "answer": [{"item": "rice", "quantity": 5, "unit": "kg"}, {"item": "curd", "quantity": 2, "unit": "kg"}]}
+{"order": "suno bhaiya, Bhaiya saib das kg chahiye", "answer": [{"item": "apple", "quantity": 10, "unit": "kg"}]}
+{"order": "mujhe adrak 250 gram aur gajar das kg aur pav das pkt dena", "answer": [{"item": "ginger", "quantity": 250, "unit": "g"}, {"item": "carrot", "quantity": 10, "unit": "kg"}, {"item": "bread", "quantity": 10, "unit": "packet"}]}
+{"order": "baad mein batata hoon", "answer": []}
+{"order": "mujhe das kilo gajar aur teen litre dudh", "answer": [{"item": "carrot", "quantity": 10, "unit": "kg"}, {"item": "milk", "quantity": 3, "unit": "litre"}]}
+{"order": "baingan 4 kg bhej do", "answer": [{"item": "brinjal", "quantity": 4, "unit": "kg"}]}
+{"order": "please 3 pkt biscuit, toothpaste do dena", "answer": [{"item": "biscuit", "quantity": 3, "unit": "packet"}, {"item": "toothpaste", "quantity": 2, "unit": "piece"}]}
+{"order": "please das packet coffee, pyaaz half kilo, jeera 200 gram bhej do", "answer": [{"item": "coffee", "quantity": 10, "unit": "packet"}, {"item": "onion", "quantity": 0.5, "unit": "kg"}, {"item": "cumin", "quantity": 200, "unit": "g"}]}
+{"order": "Bhaiya saib 1 kilo dena", "answer": [{"item": "apple", "quantity": 1, "unit": "kg"}]}
+{"order": "Bhaiya 5 kilo pyaj, arre nahi 3 kilo", "answer": [{"item": "onion", "quantity": 3, "unit": "kg"}]}
+{"order": "Bhaiya 5 packet namak, das litre tel, nimboo paanch dena", "answer": [{"item": "salt", "quantity": 5, "unit": "packet"}, {"item": "oil", "quantity": 10, "unit": "litre"}, {"item": "lemon", "quantity": 5, "unit": "piece"}]}
+{"order": "2 sabun, ek bunch dhaniya, phool gobhi 4, sabun mat bhejna", "answer": [{"item": "coriander", "quantity": 1, "unit": "bunch"}, {"item": "cauliflower", "quantity": 4, "unit": "piece"}]}
+{"order": "gajar char kg, do darjan anda, nimboo 1 bhej do", "answer": [{"item": "carrot", "quantity": 4, "unit": "kg"}, {"item": "egg", "quantity": 2, "unit": "dozen"}, {"item": "lemon", "quantity": 1, "unit": "piece"}]}
+{"order": "tel 5 litre", "answer": [{"item": "oil", "quantity": 5, "unit": "litre"}]}
+{"order": "please 100 gram haldi aur dal teen kg, dal mat dena", "answer": [{"item": "turmeric", "quantity": 100, "unit": "g"}]}
+{"order": "1 kilo bhindi, chai patti ek pkt, half kg aaloo dena", "answer": [{"item": "okra", "quantity": 1, "unit": "kg"}, {"item": "tea", "quantity": 1, "unit": "packet"}, {"item": "potato", "quantity": 0.5, "unit": "kg"}]}
+{"order": "Bhaiya char kilo dahi aur mutter 1 kg bhej do", "answer": [{"item": "curd", "quantity": 4, "unit": "kg"}, {"item": "peas", "quantity": 1, "unit": "kg"}]}
+{"order": "mujhe kele ek dozen, 4 kilo panir, 4 sabun", "answer": [{"item": "banana", "quantity": 1, "unit": "dozen"}, {"item": "paneer", "quantity": 4, "unit": "kg"}, {"item": "soap", "quantity": 4, "unit": "piece"}]}
+{"order": "4 kg tamater, sorry 10 kg", "answer": [{"item": "tomato", "quantity": 10, "unit": "kg"}]}
+{"order": "mujhe char shampoo chahiye", "answer": [{"item": "shampoo", "quantity": 4, "unit": "piece"}]}
+{"order": "Bhaiya dedh kg poha, 200 gram butter bhej do", "answer": [{"item": "poha", "quantity": 1.5, "unit": "kg"}, {"item": "butter", "quantity": 200, "unit": "g"}]}
+{"order": "mujhe bhindi dhai kilo chahiye", "answer": [{"item": "okra", "quantity": 2.5, "unit": "kg"}]}
+{"order": "lahsun 5 kilo, paanch kg palak, 5 kilo daal, lahsun mat dena", "answer": [{"item": "spinach", "quantity": 5, "unit": "kg"}, {"item": "lentils", "quantity": 5, "unit": "kg"}]}
+{"order": "please dhai kg chini", "answer": [{"item": "sugar", "quantity": 2.5, "unit": "kg"}]}
+{"order": "kal chhutti, mujhe teen packet panir bhej do", "answer": [{"item": "paneer", "quantity": 3, "unit": "packet"}]}
+{"order": "Bhaiya 5 packet namak, palak 1 bunch, namak nahi chahiye", "answer": [{"item": "spinach", "quantity": 1, "unit": "bunch"}]}
+{"order": "please palak ek bunch aur char packet coffee dena", "answer": [{"item": "spinach", "quantity": 1, "unit": "bunch"}, {"item": "coffee", "quantity": 4, "unit": "packet"}]}
+{"order": "please noodles char pkt aur kele teen darjan aur coffee ek packet bhej do", "answer": [{"item": "noodles", "quantity": 4, "unit": "packet"}, {"item": "banana", "quantity": 3, "unit": "dozen"}, {"item": "coffee", "quantity": 1, "unit": "packet"}]}
+{"order": "mujhe do phool gobhi aur butter das pkt aur 1 litre tel dena", "answer": [{"item": "cauliflower", "quantity": 2, "unit": "piece"}, {"item": "butter", "quantity": 10, "unit": "packet"}, {"item": "oil", "quantity": 1, "unit": "litre"}]}
+{"order": "kal chhutti, Bhaiya dhai kilo chole aur 250 gram panir chahiye", "answer": [{"item": "chickpeas", "quantity": 2.5, "unit": "kg"}, {"item": "paneer", "quantity": 250, "unit": "g"}]}
+{"order": "mujhe do darjan kela, 5 kg aloo, kela hata do", "answer": [{"item": "potato", "quantity": 5, "unit": "kg"}]}
+{"order": "mujhe tel 4 litre bhej do", "answer": [{"item": "oil", "quantity": 4, "unit": "litre"}]}
+{"order": "please 5 kg poha chahiye", "answer": [{"item": "poha", "quantity": 5, "unit": "kg"}]}
+{"order": "mujhe gobhi do kg, dal 5 kilo, paneer 250 gram bhej do", "answer": [{"item": "cauliflower", "quantity": 2, "unit": "kg"}, {"item": "lentils", "quantity": 5, "unit": "kg"}, {"item": "paneer", "quantity": 250, "unit": "g"}]}
+{"order": "2 bunch dhaniya, poha half kg, ghee 5 kilo, poha hata do", "answer": [{"item": "coriander", "quantity": 2, "unit": "bunch"}, {"item": "ghee", "quantity": 5, "unit": "kg"}]}
+{"order": "mujhe dhaniya paanch bunch dena", "answer": [{"item": "coriander", "quantity": 5, "unit": "bunch"}]}
+{"order": "jaldi hai, bread ek pkt chahiye", "answer": [{"item": "bread", "quantity": 1, "unit": "packet"}]}
+{"order": "doodh fat gaya tha kal wala", "answer": []}
+{"order": "Bhaiya pyaaz do kilo dena", "answer": [{"item": "onion", "quantity": 2, "unit": "kg"}]}
+{"order": "main bahar hoon, please dedh kg poha aur 10 kilo dahi bhej do", "answer": [{"item": "poha", "quantity": 1.5, "unit": "kg"}, {"item": "curd", "quantity": 10, "unit": "kg"}]}
+{"order": "Bhaiya shampoo 1 chahiye", "answer": [{"item": "shampoo", "quantity": 1, "unit": "piece"}]}
+{"order": "Bhaiya aadha darjan santre", "answer": [{"item": "orange", "quantity": 0.5, "unit": "dozen"}]}
+{"order": "Bhaiya matar do kilo dena, paise kal dunga", "answer": [{"item": "peas", "quantity": 2, "unit": "kg"}]}
+{"order": "chaval do kg chahiye", "answer": [{"item": "rice", "quantity": 2, "unit": "kg"}]}
+{"order": "please doodh aadha litre, sabun ek", "answer": [{"item": "milk", "quantity": 0.5, "unit": "litre"}, {"item": "soap", "quantity": 1, "unit": "piece"}]}

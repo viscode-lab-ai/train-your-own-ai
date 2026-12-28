@@ -14,6 +14,7 @@ Every episode moves the same project forward, and has its own folder.
 | 3 | Good examples matter more than many. Write, make, count, clean, split and read them | [episode-03-prepare-training-data](episode-03-prepare-training-data) |
 | 4 | LoRA, round, step size and batch. Train on your own computer or in Colab | [episode-04-first-training](episode-04-first-training) |
 | 5 | The same exam after training, every wrong answer, groups of mistakes, and overfitting | [episode-05-report-card](episode-05-report-card) |
+| 6 | Choose two weak points, add what is missing, train again, and prove it with a new exam | [episode-06-fix-weak-answers](episode-06-fix-weak-answers) |
 
 ## How to use this project
 

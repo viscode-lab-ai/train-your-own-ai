@@ -1,0 +1,1 @@
+Turn the shop order into a JSON list with item, quantity and unit.

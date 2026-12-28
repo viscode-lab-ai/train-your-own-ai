@@ -1,0 +1,20 @@
+{"order": "Bhaiya ek kilo tamatar dena", "answer": [{"item": "tomato", "quantity": 1, "unit": "kg"}], "type": "one item"}
+{"order": "3 packet doodh rakh dena", "answer": [{"item": "milk", "quantity": 3, "unit": "packet"}], "type": "one item"}
+{"order": "do kilo atta chahiye", "answer": [{"item": "flour", "quantity": 2, "unit": "kg"}], "type": "one item"}
+{"order": "kal subah 1 packet bread bhejna", "answer": [{"item": "bread", "quantity": 1, "unit": "packet"}], "type": "one item"}
+{"order": "aloo 3 kilo aur pyaaz 2 kilo de do", "answer": [{"item": "potato", "quantity": 3, "unit": "kg"}, {"item": "onion", "quantity": 2, "unit": "kg"}], "type": "many items"}
+{"order": "cheeni 1 kilo, chai patti 1 packet, doodh 1 packet", "answer": [{"item": "sugar", "quantity": 1, "unit": "kg"}, {"item": "tea", "quantity": 1, "unit": "packet"}, {"item": "milk", "quantity": 1, "unit": "packet"}], "type": "many items"}
+{"order": "2 sabun aur 1 toothpaste bhej dena", "answer": [{"item": "soap", "quantity": 2, "unit": "piece"}, {"item": "toothpaste", "quantity": 1, "unit": "piece"}], "type": "many items"}
+{"order": "mummy ne bola 1 kilo dal aur 5 kilo chawal", "answer": [{"item": "lentils", "quantity": 1, "unit": "kg"}, {"item": "rice", "quantity": 5, "unit": "kg"}], "type": "many items"}
+{"order": "aadha kilo bhindi", "answer": [{"item": "okra", "quantity": 0.5, "unit": "kg"}], "type": "half kilo"}
+{"order": "dedh kilo seb de dijiye", "answer": [{"item": "apple", "quantity": 1.5, "unit": "kg"}], "type": "half kilo"}
+{"order": "250 gram paneer chahiye", "answer": [{"item": "paneer", "quantity": 250, "unit": "g"}], "type": "half kilo"}
+{"order": "paav kilo hari mirch aur aadha kilo adrak", "answer": [{"item": "green chilli", "quantity": 0.25, "unit": "kg"}, {"item": "ginger", "quantity": 0.5, "unit": "kg"}], "type": "half kilo"}
+{"order": "1 darjan ande bhej do", "answer": [{"item": "egg", "quantity": 1, "unit": "dozen"}], "type": "dozen"}
+{"order": "kele do dozen, thode pakke hue", "answer": [{"item": "banana", "quantity": 2, "unit": "dozen"}], "type": "dozen"}
+{"order": "2 kelo aalu n 1 kelo pyaz", "answer": [{"item": "potato", "quantity": 2, "unit": "kg"}, {"item": "onion", "quantity": 1, "unit": "kg"}], "type": "spelling"}
+{"order": "chawl 3kg bhejo", "answer": [{"item": "rice", "quantity": 3, "unit": "kg"}], "type": "spelling"}
+{"order": "gajar 1 kilo, matar 1 kilo, matar nahi chahiye", "answer": [{"item": "carrot", "quantity": 1, "unit": "kg"}], "type": "cancelled"}
+{"order": "2 packet biscuit, sorry 3 packet kar do", "answer": [{"item": "biscuit", "quantity": 3, "unit": "packet"}], "type": "cancelled"}
+{"order": "aaj ka rate list bhejo", "answer": [], "type": "not an order"}
+{"order": "dukaan kab khulegi", "answer": [], "type": "not an order"}

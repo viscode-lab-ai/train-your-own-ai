@@ -1,0 +1,3 @@
+FROM ./shop-small.gguf
+SYSTEM Turn the shop order into a JSON list with item, quantity and unit.
+PARAMETER temperature 0

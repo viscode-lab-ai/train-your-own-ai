@@ -15,6 +15,7 @@ Every episode moves the same project forward, and has its own folder.
 | 4 | LoRA, round, step size and batch. Train on your own computer or in Colab | [episode-04-first-training](episode-04-first-training) |
 | 5 | The same exam after training, every wrong answer, groups of mistakes, and overfitting | [episode-05-report-card](episode-05-report-card) |
 | 6 | Choose two weak points, add what is missing, train again, and prove it with a new exam | [episode-06-fix-weak-answers](episode-06-fix-weak-answers) |
+| 7 | Join the notes with the model, make one GGUF file, and use it with Ollama and Python | [episode-07-run-it-with-ollama](episode-07-run-it-with-ollama) |
 
 ## How to use this project
 
